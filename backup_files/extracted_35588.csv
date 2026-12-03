@@ -1,0 +1,544 @@
+category,merchant_id,lat,lon,product_id,group_id,name,display_name,brand,variant,unit_price,mrp,price,offer_pct,inventory,is_sold_out,rating,rating_count,image_url,widget_position,product_position,is_ad,ads_campaign_id
+"Atta, Rice & Dal",35588,28.4,76.912,621817,2298161,"Right Shift Multigrain Atta (High Protein, Low GI)","Right Shift Multigrain Atta (High Protein, Low GI)",Right Shift,5 kg,,449.0,293.0,"34%
+OFF",2,False,4.599999904632568,"2,378",https://cdn.grofers.com/da/cms-assets/cms/product/a283050d-7c2e-4022-a893-f00321caa25a.png,1,1,True,475667
+"Atta, Rice & Dal",35588,28.4,76.912,333764,3262569,"Aashirvaad Shudh Chakki Atta (100% Atta, 0% Maida, 5 Kg)","Aashirvaad Shudh Chakki Atta (100% Atta, 0% Maida, 5 Kg)",Aashirvaad,5 kg,,267.0,244.0,"8%
+OFF",21,False,4.699999809265137,2 lac,https://cdn.grofers.com/da/cms-assets/cms/product/5cbf25bd-cc94-4480-9b2f-280c3c76b400.png,2,2,False,
+"Atta, Rice & Dal",35588,28.4,76.912,710806,1911555,Aashirvaad High Fibre Multigrain Atta,Aashirvaad High Fibre Multigrain Atta,Aashirvaad,2 kg,,156.0,131.0,"16%
+OFF",18,False,4.699999809265137,"89,090",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-267.png,3,3,False,
+"Atta, Rice & Dal",35588,28.4,76.912,333324,3261377,"Aashirvaad Shudh Chakki Atta (100% Atta, 0% Maida)","Aashirvaad Shudh Chakki Atta (100% Atta, 0% Maida)",Aashirvaad,10 kg,,499.0,457.0,"8%
+OFF",28,False,4.699999809265137,1.7 lac,https://cdn.grofers.com/da/cms-assets/cms/product/178ee5ad-1ac5-4218-abc2-6d6e9adf2d5f.png,4,4,False,
+"Atta, Rice & Dal",45883,28.4,76.912,652876,2282098,Organic Soul Organic Barley Flour,Organic Soul Organic Barley Flour,Organic Soul,500 g,,169.0,139.0,"17%
+OFF",2,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/1770eb63-673c-4a8e-8c26-8f11036a9f24.png,5,5,True,662442
+"Atta, Rice & Dal",35588,28.4,76.912,567092,1908971,Aashirvaad Select 100% MP Sharbati Atta,Aashirvaad Select 100% MP Sharbati Atta,Aashirvaad,2 kg,,156.0,141.0,"9%
+OFF",21,False,4.699999809265137,"81,762",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-155.png,6,6,False,
+"Atta, Rice & Dal",35588,28.4,76.912,380156,3259098,"Fortune Fresh (100% Atta, 0% Maida) Chakki Atta","Fortune Fresh (100% Atta, 0% Maida) Chakki Atta",Fortune,5 kg,,253.0,229.0,"9%
+OFF",14,False,4.599999904632568,"90,029",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1769779424274-242.png,7,7,False,
+"Atta, Rice & Dal",35588,28.4,76.912,514893,3262565,"Whole Farm Chakki Atta (100% Atta, 0% Maida)","Whole Farm Chakki Atta (100% Atta, 0% Maida)",Whole Farm,5 kg,,290.0,211.0,"27%
+OFF",19,False,4.599999904632568,1.4 lac,https://cdn.grofers.com/da/cms-assets/cms/product/63708712-d1dd-4676-9da1-8ad476fe29ac.png,8,8,False,
+"Atta, Rice & Dal",35588,28.4,76.912,514892,3259272,"Whole Farm Chakki Atta (100% Atta, 0% Maida)","Whole Farm Chakki Atta (100% Atta, 0% Maida)",Whole Farm,10 kg,,606.0,404.0,"33%
+OFF",14,False,4.5,1.3 lac,https://cdn.grofers.com/da/cms-assets/cms/product/5a934f90-7342-41d6-a084-b1cb5b2d751d.png,9,9,False,
+"Atta, Rice & Dal",35588,28.4,76.912,779990,3261157,Rajdhani Fresh Chakki Atta,Rajdhani Fresh Chakki Atta,Rajdhani,2 kg,,135.0,104.0,"22%
+OFF",35,False,4.599999904632568,"1,155",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780380797161-6.png,10,10,False,
+"Atta, Rice & Dal",35588,28.4,76.912,380157,3262760,"Fortune Fresh (100% Atta, 0% Maida) Chakki Atta","Fortune Fresh (100% Atta, 0% Maida) Chakki Atta",Fortune,10 kg,,485.0,445.0,"8%
+OFF",10,False,4.599999904632568,"59,476",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1769779424274-252.png,1,11,False,
+"Atta, Rice & Dal",35588,28.4,76.912,81299,2375879,Organic Tattva Wheat Organic Atta - 1 kg,Organic Tattva Wheat Organic Atta - 1 kg,Organic Tattva,1 kg,,95.0,76.0,"20%
+OFF",1,False,4.599999904632568,"18,141",https://cdn.grofers.com/da/cms-assets/cms/product/54926c62-c46a-43db-930f-00c075250753.png,2,12,False,
+"Atta, Rice & Dal",35588,28.4,76.912,200521,1170220,Aashirvaad High Fibre Atta with Multigrains - 10 kg,Aashirvaad High Fibre Atta with Multigrains - 10 kg,Aashirvaad,10 kg,,753.0,621.0,"17%
+OFF",5,False,4.699999809265137,"10,666",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-65.png,3,13,False,
+"Atta, Rice & Dal",35588,28.4,76.912,544468,2207016,Pansari MP Sharbati Atta,Pansari MP Sharbati Atta,Pansari,1 kg,,81.0,68.0,"16%
+OFF",10,False,4.699999809265137,"5,027",https://cdn.grofers.com/da/cms-assets/cms/product/e81f3825-8c8f-4b04-92a9-6a17ba01e4b8.png,4,14,False,
+"Atta, Rice & Dal",35588,28.4,76.912,525463,3260804,"Aashirvaad 0% Maida, 100 % MP Chakki Atta","Aashirvaad 0% Maida, 100 % MP Chakki Atta",Aashirvaad,5 kg,,309.0,263.0,"14%
+OFF",10,False,4.599999904632568,"4,910",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-110.png,5,15,False,
+"Atta, Rice & Dal",35588,28.4,76.912,692063,3266113,Aashirvaad High Protein Atta,Aashirvaad High Protein Atta,Aashirvaad,5 kg,,386.0,317.0,"17%
+OFF",13,False,4.599999904632568,"2,089",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-255.png,6,16,False,
+"Atta, Rice & Dal",35588,28.4,76.912,436305,2188228,Aashirvaad Organic Atta,Aashirvaad Organic Atta,Aashirvaad,5 kg,,414.0,341.0,"17%
+OFF",4,False,4.699999809265137,"8,334",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-94.png,7,17,False,
+"Atta, Rice & Dal",35588,28.4,76.912,436304,2188226,Aashirvaad Organic Atta,Aashirvaad Organic Atta,Aashirvaad,1 kg,,86.0,74.0,"13%
+OFF",11,False,4.699999809265137,"11,417",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-78.png,8,18,False,
+"Atta, Rice & Dal",35588,28.4,76.912,86973,2375878,Organic Tattva Wheat Organic Atta - 5 kg,Organic Tattva Wheat Organic Atta - 5 kg,Organic Tattva,5 kg,,450.0,320.0,"28%
+OFF",2,False,4.5,"6,055",https://cdn.grofers.com/da/cms-assets/cms/product/b7f3187d-e5de-48d1-8e38-cf94ab9c23ec.png,9,19,False,
+"Atta, Rice & Dal",35588,28.4,76.912,526292,3261802,"Two Brothers Khapli Wheat Atta, Stoneground","Two Brothers Khapli Wheat Atta, Stoneground",Two Brothers,2 kg,,425.0,305.0,"28%
+OFF",1,False,4.699999809265137,"4,144",https://cdn.grofers.com/da/cms-assets/cms/product/ffe45658-9291-46b9-a9a6-2fceca46366f.png,10,20,False,
+"Atta, Rice & Dal",35588,28.4,76.912,681109,3261013,"Whole Farm Chakki Atta (100% Atta, 0% Maida)","Whole Farm Chakki Atta (100% Atta, 0% Maida)",Whole Farm,2 kg,,110.0,87.0,"20%
+OFF",8,False,4.590000152587891,1 lac,https://cdn.grofers.com/da/cms-assets/cms/product/3ad02d45-0cde-4394-9ab7-20d362df31b0.png,1,21,False,
+"Atta, Rice & Dal",35588,28.4,76.912,3867,2450559,Pillsbury High Fibre Multigrain Atta,Pillsbury High Fibre Multigrain Atta,Pillsbury,5 kg,,367.0,293.0,"20%
+OFF",4,False,4.599999904632568,"5,998",https://cdn.grofers.com/da/cms-assets/cms/product/71fc2b8b-614d-46ea-839d-4a03152509dd.png,2,22,False,
+"Atta, Rice & Dal",35588,28.4,76.912,552930,2519002,Pansari MP Sharbati Atta,Pansari MP Sharbati Atta,Pansari,5 kg,,360.0,305.0,"15%
+OFF",4,False,4.599999904632568,"2,669",https://cdn.grofers.com/da/cms-assets/cms/product/ce6f831e-347e-4da6-b9c5-592a93822d15.png,3,23,False,
+"Atta, Rice & Dal",35588,28.4,76.912,544463,2422205,Fortune Premium MP Sharbati Atta,Fortune Premium MP Sharbati Atta,Fortune,5 kg,,385.0,297.0,"22%
+OFF",6,False,4.599999904632568,"5,905",https://cdn.grofers.com/da/cms-assets/cms/product/fc1a2841-870b-4921-862d-efc8890a3448.png,4,24,False,
+"Atta, Rice & Dal",35588,28.4,76.912,55389,3261064,Patanjali Whole Wheat Chakki Atta (with Bran),Patanjali Whole Wheat Chakki Atta (with Bran),Patanjali,5 kg,,255.0,229.0,"10%
+OFF",3,False,4.699999809265137,"14,259",https://cdn.grofers.com/da/cms-assets/cms/product/bc0577fb-33d8-4fff-80f7-61596307537c.png,5,25,False,
+"Atta, Rice & Dal",35588,28.4,76.912,23694,3282842,Pillsbury Fresh Chakki Atta (0% Maida),Pillsbury Fresh Chakki Atta (0% Maida),Pillsbury,10 kg,,495.0,410.0,"17%
+OFF",6,False,4.610000133514404,"21,954",https://cdn.grofers.com/da/cms-assets/cms/product/8a2f66b1-2945-466b-89ec-e0b3d6c7ad4f.png,6,26,False,
+"Atta, Rice & Dal",35588,28.4,76.912,729621,2432845,Fortune Multigrain Atta,Fortune Multigrain Atta,Fortune,5 kg,,386.0,297.0,"23%
+OFF",4,False,4.599999904632568,"2,506",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781516241787-71.png,7,27,False,
+"Atta, Rice & Dal",35588,28.4,76.912,500270,3262253,Vikram Mills Fresh Chakki Atta,Vikram Mills Fresh Chakki Atta,Vikram Mills,5 kg,,233.0,207.0,"11%
+OFF",9,False,4.5,"10,250",https://cdn.grofers.com/da/cms-assets/cms/product/9df11473-ce29-47ab-92f7-271c56b40ec1.png,8,28,False,
+"Atta, Rice & Dal",45883,28.4,76.912,728931,2429471,Grannyways Sharbati Atta,Grannyways Sharbati Atta,Grannyways,4.5 kg,,450.0,379.0,"15%
+OFF",3,False,3.9000000953674316,44,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1779180405547-96.png,9,29,False,
+"Atta, Rice & Dal",35588,28.4,76.912,751224,3261302,Aashirvaad M.P. Chakki Atta,Aashirvaad M.P. Chakki Atta,Aashirvaad,2 kg,,126.0,120.0,,1,False,4.599999904632568,252,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770185545899-227.png,10,30,False,
+"Atta, Rice & Dal",35588,28.4,76.912,55399,3273497,Pillsbury Fresh Superior-Quality Chakki Atta (0% Maida),Pillsbury Fresh Superior-Quality Chakki Atta (0% Maida),Pillsbury,5 kg,,264.0,215.0,"18%
+OFF",8,False,4.599999904632568,"14,656",https://cdn.grofers.com/da/cms-assets/cms/product/24c6c5ce-3a0b-4fe3-a91c-0e2bb8088799.png,1,31,False,
+"Atta, Rice & Dal",35588,28.4,76.912,492184,2653925,Two Brothers Jaggery Powder Sugarcane Crushed Granular,Two Brothers Jaggery Powder Sugarcane Crushed Granular,Two Brothers,500 g,,125.0,102.0,"18%
+OFF",19,False,4.699999809265137,"2,493",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786843918347-661.png,2,32,False,
+"Atta, Rice & Dal",35588,28.4,76.912,40912,3434738,Nature Fresh Shuddh Chakki Atta,Nature Fresh Shuddh Chakki Atta,Nature Fresh,5 kg,,260.0,213.0,"18%
+OFF",3,False,4.599999904632568,"9,505",https://cdn.grofers.com/da/cms-assets/cms/product/34c33340-1cde-45c6-a411-8eb0aa18972d.png,3,33,False,
+"Atta, Rice & Dal",35588,28.4,76.912,526764,3260790,"Aashirvaad 0% Maida, 100% MP Chakki Atta","Aashirvaad 0% Maida, 100% MP Chakki Atta",Aashirvaad,10 kg,,610.0,492.0,"19%
+OFF",6,False,4.599999904632568,"4,168",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-125.png,4,34,False,
+"Atta, Rice & Dal",45883,28.4,76.912,716407,3259966,Diabexy Sugar Control Low GI Atta,Diabexy Sugar Control Low GI Atta,Diabexy,1 kg,,,599.0,,5,False,4.699999809265137,161,https://cdn.grofers.com/da/cms-assets/cms/product/91fe9f8d-a9d7-4d9e-9396-d79b5fe5e8b2.png,5,35,False,
+"Atta, Rice & Dal",35588,28.4,76.912,55388,3262668,Patanjali Traditional Whole Wheat Chakki Atta (with Bran),Patanjali Traditional Whole Wheat Chakki Atta (with Bran),Patanjali,10 kg,,480.0,421.0,"12%
+OFF",6,False,4.699999809265137,"10,186",https://cdn.grofers.com/da/cms-assets/cms/product/0cf8e9a9-af49-4f0c-9f6a-c3623efceebd.png,6,36,False,
+"Atta, Rice & Dal",35588,28.4,76.912,653347,3261135,"Two Brothers Khapli Wheat Atta, Stoneground","Two Brothers Khapli Wheat Atta, Stoneground",Two Brothers,5 kg,,995.0,825.0,"17%
+OFF",4,False,4.599999904632568,"1,014",https://cdn.grofers.com/da/cms-assets/cms/product/e2f381c2-7df9-4cd1-a0ac-7ab76d929ef2.png,7,37,False,
+"Atta, Rice & Dal",35588,28.4,76.912,23951,3261698,Nature Fresh Sampoorna Chakki Atta,Nature Fresh Sampoorna Chakki Atta,Nature Fresh,10 kg,,495.0,409.0,"17%
+OFF",2,False,4.599999904632568,"5,449",https://cdn.grofers.com/da/cms-assets/cms/product/66bc1c7c-23fe-46a4-96b7-1cbe0926cc49.png,8,38,False,
+"Atta, Rice & Dal",35588,28.4,76.912,678085,2282150,Organic Tattva Organic Multigrain Flour,Organic Tattva Organic Multigrain Flour,Organic Tattva,5 kg,,625.0,502.0,"19%
+OFF",2,False,4.400000095367432,510,https://cdn.grofers.com/da/cms-assets/cms/product/6357bf10-f3a0-4755-955c-8bd218e46f2b.png,9,39,False,
+"Atta, Rice & Dal",35588,28.4,76.912,1377227,3099161,Protein Chef Ultra High Protein Atta,Protein Chef Ultra High Protein Atta,Protein Chef,1 kg,,299.0,249.0,"16%
+OFF",3,False,4.5,75,https://cdn.grofers.com/da/cms-assets/cms/product/19e223fd-72ca-47a6-ba69-1e013bdb2ff8.png,10,40,False,
+"Atta, Rice & Dal",35588,28.4,76.912,691794,3259860,Aashirvaad High Protein Atta,Aashirvaad High Protein Atta,Aashirvaad,1 kg,,80.0,67.0,"16%
+OFF",4,False,4.599999904632568,"2,089",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780996492697-243.png,1,41,False,
+"Atta, Rice & Dal",35588,28.4,76.912,293407,3261697,Aashirvaad Low GI Sugar Release Control Atta,Aashirvaad Low GI Sugar Release Control Atta,Aashirvaad,5 kg,,540.0,489.0,"9%
+OFF",2,False,4.5,813,https://cdn.grofers.com/da/cms-assets/cms/product/d3b15d2a-47e1-4863-b68c-ccf383f9f0ac.png,2,42,False,
+"Atta, Rice & Dal",35588,28.4,76.912,613121,3262244,Aashirvaad Chakki Khapli Wheat Atta,Aashirvaad Chakki Khapli Wheat Atta,Aashirvaad,1 kg,,240.0,160.0,"33%
+OFF",2,False,4.400000095367432,364,https://cdn.grofers.com/da/cms-assets/cms/product/b340c9f9-957b-48b8-94c5-d807df1d58b1.png,3,43,False,
+"Atta, Rice & Dal",35588,28.4,76.912,561626,3326070,"Protein Chef Gluten Free Millet Atta (Bajra, Jowar, Ragi Flour)","Protein Chef Gluten Free Millet Atta (Bajra, Jowar, Ragi Flour)",Protein Chef,1 kg,,,299.0,,2,False,4.699999809265137,"2,147",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1783488455000-377.png,4,44,False,
+"Atta, Rice & Dal",35588,28.4,76.912,596996,3261636,Better Nutrition Wheat Chakki Atta – 2X Nutrition,Better Nutrition Wheat Chakki Atta – 2X Nutrition,Better Nutrition,2 kg,,200.0,161.0,"19%
+OFF",4,False,4.599999904632568,"3,087",https://cdn.grofers.com/da/cms-assets/cms/product/77ccf3cd-efc3-4ee3-a3fa-1b63f2b80677.png,5,45,False,
+"Atta, Rice & Dal",35588,28.4,76.912,365683,3259371,Pansari Fresh Chakki Atta (0% Maida),Pansari Fresh Chakki Atta (0% Maida),Pansari,10 kg,,492.0,438.0,"10%
+OFF",3,False,4.400000095367432,"6,574",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1779170469365-17.png,6,46,False,
+"Atta, Rice & Dal",35588,28.4,76.912,780218,2842565,True Story Whole Wheat Organic Atta (Gehun ka Atta),True Story Whole Wheat Organic Atta (Gehun ka Atta),True Story,1 kg,,95.0,73.0,"23%
+OFF",1,False,4.599999904632568,242,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782198535399-431.png,7,47,False,
+"Atta, Rice & Dal",35588,28.4,76.912,500269,3262363,Vikram Mills Fresh Chakki Atta,Vikram Mills Fresh Chakki Atta,Vikram Mills,10 kg,,431.0,412.0,,2,False,4.400000095367432,"5,735",https://cdn.grofers.com/da/cms-assets/cms/product/1ba53f8b-5c1f-43df-afa3-6518cd97954a.png,8,48,False,
+"Atta, Rice & Dal",45883,28.4,76.912,596134,3262400,Better Nutrition Wheat Chakki Atta – 2X Nutrition,Better Nutrition Wheat Chakki Atta – 2X Nutrition,Better Nutrition,5 kg,,500.0,388.0,"22%
+OFF",5,False,4.599999904632568,"3,087",https://cdn.grofers.com/da/cms-assets/cms/product/ff2e236e-2831-4b5a-b811-9b90452b1307.png,9,49,False,
+"Atta, Rice & Dal",45883,28.4,76.912,718396,3259850,Nutroactive Keto Low Carb Atta,Nutroactive Keto Low Carb Atta,Nutroactive,1 kg,,,531.0,,4,False,4.800000190734863,111,https://cdn.grofers.com/da/cms-assets/cms/product/f4d8cd46-5f90-4bb2-be13-ce2b201be757.png,10,50,False,
+"Atta, Rice & Dal",45883,28.4,76.912,705687,3265328,Alokam Sattvam Fresh Sharbati Wheat Chakki Atta,Alokam Sattvam Fresh Sharbati Wheat Chakki Atta,Alokam Sattvam,5 kg,,550.0,399.0,"27%
+OFF",1,False,4.699999809265137,52,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770358812199-67.png,1,51,False,
+"Atta, Rice & Dal",45883,28.4,76.912,656999,3268552,Rosier Stoneground Khapli Wheat Atta,Rosier Stoneground Khapli Wheat Atta,Rosier,5 kg,,1199.0,999.0,"16%
+OFF",2,False,4.389999866485596,218,https://cdn.grofers.com/da/cms-assets/cms/product/0491b68d-90bf-494a-8248-61fa59dd1374.png,2,52,False,
+"Atta, Rice & Dal",35588,28.4,76.912,437289,2188230,24 Mantra Organic 7 Grain Atta,24 Mantra Organic 7 Grain Atta,24 Mantra Organic,1 kg,,140.0,128.0,"8%
+OFF",2,False,4.599999904632568,"2,741",https://cdn.grofers.com/da/cms-assets/cms/product/311d636f-130f-40ba-a8f0-86a1b6040663.png,3,53,False,
+"Atta, Rice & Dal",35588,28.4,76.912,498764,2502460,Amul Organic Atta (Whole Wheat),Amul Organic Atta (Whole Wheat),Amul,1 kg,,75.0,64.0,"14%
+OFF",1,False,4.5,"6,199",https://cdn.grofers.com/da/cms-assets/cms/product/c8d21d50-6e98-4f61-8695-0739142620e5.png,4,54,False,
+"Atta, Rice & Dal",35588,28.4,76.912,803209,3470988,Anveshan Khapli Multigrain Atta,Anveshan Khapli Multigrain Atta,Anveshan,2 kg,,360.0,252.0,"30%
+OFF",1,False,4.599999904632568,316,https://cdn.grofers.com/da/cms-assets/cms/product/e1ea02efba3a4756aa52284187e290ab.png,5,55,False,
+"Atta, Rice & Dal",35588,28.4,76.912,540333,2971061,Natureland Organics Fresh Chakki Organic Atta,Natureland Organics Fresh Chakki Organic Atta,Natureland Organics,3 kg,,248.0,169.0,"31%
+OFF",2,False,4.5,"1,445",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1784097453378-154.png,6,56,False,
+"Atta, Rice & Dal",45883,28.4,76.912,479032,523750,Praakritik Organic Khapli Wheat Atta,Praakritik Organic Khapli Wheat Atta,Praakritik,5 kg,,945.0,752.0,"20%
+OFF",1,False,4,324,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771395208762-218.png,7,57,False,
+"Atta, Rice & Dal",35588,28.4,76.912,806406,3471060,Two Brothers Khapli Multigrain Atta,Two Brothers Khapli Multigrain Atta,Two Brothers,2 kg,,395.0,378.0,,2,False,4.699999809265137,61,https://cdn.grofers.com/da/cms-assets/cms/product/e68724b0-000d-4fca-8eba-4dd3f532e832.png,8,58,False,
+"Atta, Rice & Dal",35588,28.4,76.912,796912,3261548,Anveshan Cold Pressed Khapli Wheat Atta,Anveshan Cold Pressed Khapli Wheat Atta,Anveshan,2 kg,,465.0,327.0,"29%
+OFF",3,False,4.599999904632568,201,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1784101541636-306.png,9,59,False,
+"Atta, Rice & Dal",35588,28.4,76.912,780409,3259683,Two Brothers High Protein Khapli Wheat Atta,Two Brothers High Protein Khapli Wheat Atta,Two Brothers,2 kg,,545.0,447.0,"17%
+OFF",1,False,4.599999904632568,157,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786846815782-258.png,10,60,False,
+"Atta, Rice & Dal",45883,28.4,76.912,795372,2954696,Doodhvale Farms Cold Pressed Khapli Wheat Atta,Doodhvale Farms Cold Pressed Khapli Wheat Atta,Doodhvale Farms,1 kg,,279.0,165.0,"40%
+OFF",4,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/6dcab1a5-22f5-4c8e-b098-58cd3cf8e21b.png,1,61,False,
+"Atta, Rice & Dal",35588,28.4,76.912,497142,842266,Pillsbury Gold Sharbati Atta,Pillsbury Gold Sharbati Atta,Pillsbury,5 kg,,351.0,283.0,"19%
+OFF",3,False,4.5,"1,557",https://cdn.grofers.com/da/cms-assets/cms/product/94ea24ed-7073-4107-83aa-1acfb58270cd.png,2,62,False,
+"Atta, Rice & Dal",45883,28.4,76.912,734829,3038562,Nutroactive Daily Keto Low Carb Atta,Nutroactive Daily Keto Low Carb Atta,Nutroactive,1 kg,,399.0,395.0,,1,False,4.800000190734863,54,https://cdn.grofers.com/da/cms-assets/cms/product/55d4f24f-9a73-447e-96b6-715aad8ef80b.png,3,63,False,
+"Atta, Rice & Dal",45883,28.4,76.912,1403893,3259324,Nutroactive Keto Low Carb Atta,Nutroactive Keto Low Carb Atta,Nutroactive,750 g,,555.0,399.0,"28%
+OFF",3,False,4.699999809265137,70,https://cdn.grofers.com/da/cms-assets/cms/product/9b22d04b1774450d92ac099e8126533d.png,4,64,False,
+"Atta, Rice & Dal",35588,28.4,76.912,478956,3047059,Praakritik Natural Khapli Wheat Atta - 1 Kg,Praakritik Natural Khapli Wheat Atta - 1 Kg,Praakritik,1 kg,,189.0,163.0,"13%
+OFF",1,False,4.199999809265137,796,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771395208762-204.png,5,65,False,
+"Atta, Rice & Dal",35588,28.4,76.912,673525,3465869,Protein Chef  Ultra Lo Carb Keto Atta (High Fibre),Protein Chef  Ultra Lo Carb Keto Atta (High Fibre),Protein Chef,1 kg,,575.0,520.0,"9%
+OFF",1,False,4.300000190734863,168,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1779421790948-3232.png,6,66,False,
+"Atta, Rice & Dal",35588,28.4,76.912,780344,2843377,True Story Organic Khapli Wheat Atta,True Story Organic Khapli Wheat Atta,True Story,1 kg,,210.0,156.0,"25%
+OFF",1,False,4.400000095367432,68,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782198535399-433.png,7,67,False,
+"Atta, Rice & Dal",35588,28.4,76.912,579854,3259096,"Two Brothers Khapli Wheat Atta, Stoneground","Two Brothers Khapli Wheat Atta, Stoneground",Two Brothers,1 kg,,225.0,205.0,"8%
+OFF",8,False,4.699999809265137,"4,144",https://cdn.grofers.com/da/cms-assets/cms/product/a973bd93-183a-4726-87dd-151f58ab575b.png,8,68,False,
+"Atta, Rice & Dal",35588,28.4,76.912,365682,3259714,Pansari Fresh Chakki Atta (0% Maida),Pansari Fresh Chakki Atta (0% Maida),Pansari,5 kg,,255.0,221.0,"13%
+OFF",3,False,4.400000095367432,"6,574",https://cdn.grofers.com/da/cms-assets/cms/product/47a24100-3367-4d6d-b167-50b173b815ae.png,9,69,False,
+"Atta, Rice & Dal",35588,28.4,76.912,502556,2502408,Just Organik Organic Atta (Gluten Free),Just Organik Organic Atta (Gluten Free),Just Organik,1.5 kg,,350.0,271.0,"22%
+OFF",1,False,4.400000095367432,61,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1784189641417-418.png,10,70,False,
+"Atta, Rice & Dal",45883,28.4,76.912,726022,3260706,Mill-it Chakki Khapli Wheat Atta,Mill-it Chakki Khapli Wheat Atta,Mill-it,5 kg,,1145.0,1031.0,"9%
+OFF",1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/0dd3e64e-c74a-43d8-a3b2-8a6134c60774.png,1,71,False,
+"Atta, Rice & Dal",45883,28.4,76.912,28587,3296931,Pro Nature Whole Wheat Atta,Pro Nature Whole Wheat Atta,Pro Nature,5 kg,,449.0,393.0,"12%
+OFF",1,False,3.799999952316284,50,https://cdn.grofers.com/da/cms-assets/cms/product/bc3d8abf-5d82-4682-b27b-a386fa22b917.png,2,72,False,
+"Atta, Rice & Dal",45883,28.4,76.912,775140,2814443,The Mills & Co Whole Wheat Sharbati Atta,The Mills & Co Whole Wheat Sharbati Atta,The Mills & Co,2 kg,,299.0,229.0,"23%
+OFF",1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/9ca0c67e-d920-4b8f-a0e6-538a7f8f76ce.png,3,73,False,
+"Atta, Rice & Dal",35588,28.4,76.912,776104,3265606,Manna Low GI Atta,Manna Low GI Atta,Manna,1 kg,,179.0,137.0,"23%
+OFF",1,False,4.5,125,https://cdn.grofers.com/da/cms-assets/cms/product/f21d8cca-b7f2-47d8-8ba7-745541795ccd.png,4,74,False,
+"Atta, Rice & Dal",45883,28.4,76.912,723123,2707365,Alokam Sattvam Multigrain Atta,Alokam Sattvam Multigrain Atta,Alokam Sattvam,5 kg,,700.0,499.0,"28%
+OFF",3,False,4.599999904632568,37,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1773650085808-386.png,5,75,False,
+"Atta, Rice & Dal",45883,28.4,76.912,712667,2344532,Mill-it Multigrain Atta,Mill-it Multigrain Atta,Mill-it,5 kg,,745.0,671.0,"9%
+OFF",1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/266cc66f-d53b-45c1-9abc-8b74e1b50ee7.png,6,76,False,
+"Atta, Rice & Dal",45883,28.4,76.912,717105,2370606,Rajasthani Shree Ann Navratan Multigrain Atta,Rajasthani Shree Ann Navratan Multigrain Atta,Rajasthani Shree Ann,1 kg,,299.0,199.0,"33%
+OFF",1,False,4.599999904632568,26,https://cdn.grofers.com/da/cms-assets/cms/product/5f49d136-aa4a-42b3-b57b-366d32ce6c85.png,7,77,False,
+"Atta, Rice & Dal",45883,28.4,76.912,1402151,3186562,Mittal Organics Bejad Organic Multigrain Atta,Mittal Organics Bejad Organic Multigrain Atta,Mittal Organics,900 g,,299.0,99.0,"66%
+OFF",1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/0f0eb13ec73b4d4eb819b5e19e726163.png,8,78,False,
+"Atta, Rice & Dal",45883,28.4,76.912,673335,2131898,Mill-it Fresh Chakki Sharbati Atta,Mill-it Fresh Chakki Sharbati Atta,Mill-it,5 kg,,,495.0,,1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/05b2ebc5-b058-4820-86b8-071ab9c4f2c6.png,9,79,False,
+"Atta, Rice & Dal",45883,28.4,76.912,681078,3259113,Native Again Heritage Khapli Wheat Atta,Native Again Heritage Khapli Wheat Atta,Native Again Heritage,1 kg,,280.0,249.0,"11%
+OFF",1,False,4.300000190734863,34,https://cdn.grofers.com/da/cms-assets/cms/product/e946a3a2-b184-4cfa-a237-eda3562b0e11.png,10,80,False,
+"Atta, Rice & Dal",45883,28.4,76.912,1435427,3306149,Poshan Mantra Fresh Chakki Atta,Poshan Mantra Fresh Chakki Atta,Poshan Mantra,5 kg,,325.0,300.0,"7%
+OFF",1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/bdaf36c1780e46a28d919ee7b7e71889.png,1,81,False,
+"Atta, Rice & Dal",45883,28.4,76.912,722830,3262239,Samsara Khapli Wheat Atta & A2 Bilona Ghee Combo,Samsara Khapli Wheat Atta & A2 Bilona Ghee Combo,Samsara,2 x 1 kg + 100 ml,,800.0,305.0,"61%
+OFF",2,False,4.099999904632568,49,https://cdn.grofers.com/da/cms-assets/cms/product/67117dfd-fa0c-4979-b25d-e0f2b4598317.png,2,82,False,
+"Atta, Rice & Dal",45883,28.4,76.912,721299,2709083,Swabhoj 7 Grain Multigrain Atta Stone-Ground & High Fibre,Swabhoj 7 Grain Multigrain Atta Stone-Ground & High Fibre,Swabhoj,2.5 kg,,445.0,359.0,"19%
+OFF",1,False,4.300000190734863,99,https://cdn.grofers.com/da/cms-assets/cms/product/aa8f771a-c46e-4bf6-849b-912c2d270fcf.png,3,83,False,
+"Atta, Rice & Dal",45883,28.4,76.912,711939,2710916,The Very Grain Sugar Control Multigrain Atta,The Very Grain Sugar Control Multigrain Atta,The Very Grain,2 kg,,375.0,350.0,"6%
+OFF",1,False,4.099999904632568,56,https://cdn.grofers.com/da/cms-assets/cms/product/d718c1ad-9cb0-4c3a-b323-5dfce6c4d7d4.png,4,84,False,
+"Atta, Rice & Dal",45883,28.4,76.912,756969,3260042,Thrive Wellbeing AlphaGrain High Protein Atta,Thrive Wellbeing AlphaGrain High Protein Atta,Thrive Wellbeing,1 kg,,299.0,249.0,"16%
+OFF",3,False,4.300000190734863,24,https://cdn.grofers.com/da/cms-assets/cms/product/e94e226d-6642-4f3b-816f-cd1625f9322f.png,5,85,False,
+"Atta, Rice & Dal",35588,28.4,76.912,626915,3471061,Two Brothers Khapli Multigrain Atta (8 grains),Two Brothers Khapli Multigrain Atta (8 grains),Two Brothers,1 kg,,205.0,149.0,,0,False,4.699999809265137,"2,213",https://cdn.grofers.com/da/cms-assets/cms/product/5dcfcf08-c85a-469d-92fc-9bf9e9e9d498.png,6,86,False,
+"Atta, Rice & Dal",35588,28.4,76.912,364786,2188224,Organic Tattva Multigrain Organic Atta,Organic Tattva Multigrain Organic Atta,Organic Tattva,1 kg,,125.0,102.0,,0,False,4.599999904632568,"6,910",https://cdn.grofers.com/da/cms-assets/cms/product/507b4925-edf9-4e48-bd81-a1ecbbc87f7e.png,7,87,False,
+"Atta, Rice & Dal",35588,28.4,76.912,21686,2188218,24 Mantra Organic Premium Whole Wheat Atta,24 Mantra Organic Premium Whole Wheat Atta,24 Mantra Organic,1 kg,,90.0,72.0,,0,False,4.599999904632568,"2,510",https://cdn.grofers.com/da/cms-assets/cms/product/0ad6d34f-014d-4bae-a581-b88494575628.png,8,88,False,
+"Atta, Rice & Dal",35588,28.4,76.912,755601,3471059,Two Brothers Khapli Multigrain Atta,Two Brothers Khapli Multigrain Atta,Two Brothers,5 kg,,945.0,765.0,,0,False,4.5,276,https://cdn.grofers.com/da/cms-assets/cms/product/569ab9cc-0c5b-4828-81c6-a882f93246ec.png,9,89,False,
+"Atta, Rice & Dal",45883,28.4,76.912,680868,2154085,Sugarfit Sugar Control Multigrain Atta,Sugarfit Sugar Control Multigrain Atta,Sugarfit,1 kg,,180.0,168.0,,0,False,4.400000095367432,179,https://cdn.grofers.com/da/cms-assets/cms/product/d65b549e-022c-48cc-88c1-b63d9ffa43ff.png,10,90,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,15907,2192325,Fortune Premium Kachi Ghani Pure Mustard Oil (910 g),Fortune Premium Kachi Ghani Pure Mustard Oil (910 g),Fortune,910 g,,280.0,239.0,"14%
+OFF",3,False,4.699999809265137,2.1 lac,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771824015094-4.png,1,1,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,103115,1910859,Pansari Kacchi Ghani Mustard Oil,Pansari Kacchi Ghani Mustard Oil,Pansari,1 ltr,,245.0,222.0,"9%
+OFF",4,False,4.599999904632568,"53,722",https://cdn.grofers.com/da/cms-assets/cms/product/f897d996-1f8e-4f55-8db0-19ef6ee1bd96.png,2,2,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,43,2215886,Fortune Sunlite Refined Sunflower Oil,Fortune Sunlite Refined Sunflower Oil,Fortune,1 ltr,,240.0,193.0,"19%
+OFF",17,False,4.699999809265137,1.5 lac,https://cdn.grofers.com/da/cms-assets/cms/product/61c67eb1-3f1b-423c-bc55-6b7fba83a5c9.png,3,3,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,35033,190625,Dalda Kachi Ghani Mustard Oil,Dalda Kachi Ghani Mustard Oil,Dalda,1 ltr,,253.0,224.0,"11%
+OFF",4,False,4.599999904632568,"33,989",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770013136174-367.png,4,4,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,488303,2131716,Saffola Gold Corn & Rice Bran Refined Blended Cooking Oil (1 ltr),Saffola Gold Corn & Rice Bran Refined Blended Cooking Oil (1 ltr),Saffola,910 g,,240.0,205.0,"14%
+OFF",22,False,4.699999809265137,"28,835",https://cdn.grofers.com/da/cms-assets/cms/product/b3b025d5-7d23-4955-b2a9-b4471df66b29.png,5,5,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,14624,530614,Fortune Rice Bran Oil,Fortune Rice Bran Oil,Fortune,870 g,,230.0,186.0,"19%
+OFF",18,False,4.599999904632568,"50,350",https://cdn.grofers.com/da/cms-assets/cms/product/9aeb0ccc-6a54-43ff-ac9a-a8006b66cc27.png,6,6,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,501475,1291883,Fortune Refined Groundnut Oil,Fortune Refined Groundnut Oil,Fortune,1 ltr,,250.0,218.0,"12%
+OFF",25,False,4.699999809265137,"21,540",https://cdn.grofers.com/da/cms-assets/cms/product/71314ad0-3ef2-4a69-a1df-bf53d3465fc5.png,7,7,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,544595,3108891,Tata Simply Better Pure Cold Pressed Mustard Oil /Sarso Oil,Tata Simply Better Pure Cold Pressed Mustard Oil /Sarso Oil,Tata,1 ltr,,375.0,309.0,"17%
+OFF",11,False,4.699999809265137,"14,275",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-412.png,8,8,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,35771,190480,Fortune Premium Kachi Ghani Pure Mustard Oil,Fortune Premium Kachi Ghani Pure Mustard Oil,Fortune,500 ml,,159.0,125.0,"21%
+OFF",3,False,4.699999809265137,"25,561",https://cdn.grofers.com/da/cms-assets/cms/product/3c5c742e-0be0-411f-9c60-b99a8ae41efa.png,9,9,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,50,190401,Fortune Premium Kachi Ghani Pure Mustard Oil,Fortune Premium Kachi Ghani Pure Mustard Oil,Fortune,910 g,,275.0,242.0,"12%
+OFF",3,False,4.699999809265137,1.6 lac,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771591544688-5.png,10,10,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,56007,616358,Dhara Lite N Fine Refined Soyabean Oil,Dhara Lite N Fine Refined Soyabean Oil,Dhara,1 ltr,,215.0,162.0,"24%
+OFF",10,False,4.599999904632568,"37,218",https://cdn.grofers.com/da/cms-assets/cms/product/0f9471c4-375f-460a-9d0b-1b0dc646fd30.png,1,11,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,757086,2657112,Vibhor Refined Soyabean Oil,Vibhor Refined Soyabean Oil,Vibhor,1 ltr,,184.0,154.0,"16%
+OFF",36,False,4.5,"11,344",https://cdn.grofers.com/da/cms-assets/cms/product/4d383993-47c7-4497-a2be-215f58c60ba0.png,2,12,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,308223,2519711,Pansari Tilsari Edible Vegetable Oil,Pansari Tilsari Edible Vegetable Oil,Pansari,1 ltr,,254.0,200.0,"21%
+OFF",7,False,4.599999904632568,"7,344",https://cdn.grofers.com/da/cms-assets/cms/product/2080e953-b1e0-4270-98aa-ab25bd16b2c1.png,3,13,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,108920,2131709,Saffola Active Rice Bran & Soyabean Blended Cooking Oil,Saffola Active Rice Bran & Soyabean Blended Cooking Oil,Saffola,1 ltr,,218.0,186.0,"14%
+OFF",14,False,4.599999904632568,"56,565",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786843918347-131.png,4,14,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,400963,191174,Fortune Sunlite Refined Sunflower Oil,Fortune Sunlite Refined Sunflower Oil,Fortune,1.74 kg,,500.0,411.0,"17%
+OFF",8,False,4.699999809265137,"16,570",https://cdn.grofers.com/da/cms-assets/cms/product/75d5b122-7165-494c-90c7-55668c0b7bdb.png,5,15,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,540277,1219167,Patanjali Virgin Sesame Oil (Gingelly/Til Oil),Patanjali Virgin Sesame Oil (Gingelly/Til Oil),Patanjali,500 ml,,,167.0,,9,False,4.599999904632568,"9,498",https://cdn.grofers.com/da/cms-assets/cms/product/d015fc69-fdab-415e-844c-7f9776bcdfc5.png,6,16,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,429801,444856,Dabur Cold Pressed Mustard Oil,Dabur Cold Pressed Mustard Oil,Dabur,1 ltr,,399.0,281.0,"29%
+OFF",6,False,4.699999809265137,"3,201",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786167427636-148.png,7,17,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,11299,3172029,Patanjali Mustard Oil Kachi Ghani (Cold Pressed),Patanjali Mustard Oil Kachi Ghani (Cold Pressed),Patanjali,1 ltr,,250.0,245.0,,4,False,4.599999904632568,"24,764",https://cdn.grofers.com/da/cms-assets/cms/product/1c9922a5-cee1-4f9e-a493-5f68db7bb316.png,8,18,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,15902,190479,Fortune Premium Kachi Ghani Pure Mustard Oil,Fortune Premium Kachi Ghani Pure Mustard Oil,Fortune,4.55 kg,,1325.0,1173.0,"11%
+OFF",1,False,4.699999809265137,"22,076",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771591553045-4.png,9,19,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,18585,777073,Mahakosh Refined Soyabean Oil,Mahakosh Refined Soyabean Oil,Mahakosh,750 g,,195.0,160.0,"17%
+OFF",11,False,4.599999904632568,"41,384",https://cdn.grofers.com/da/cms-assets/cms/product/cc28bbe7-9f51-4b49-89de-04d450d93cd7.png,10,20,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,174727,1786102,Dhara Kachi Ghani Mustard Oil (0% Trans Fat),Dhara Kachi Ghani Mustard Oil (0% Trans Fat),Dhara,1 ltr,,260.0,229.0,"11%
+OFF",4,False,4.599999904632568,"20,594",https://cdn.grofers.com/da/cms-assets/cms/product/02808b34-b4e9-45a6-addb-cd670c1eb8a5.png,1,21,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,544594,3108827,Tata Simply Better Pure Cold Pressed Groundnut Oil / Peanut Oil,Tata Simply Better Pure Cold Pressed Groundnut Oil / Peanut Oil,Tata,1 ltr,,525.0,422.0,"19%
+OFF",3,False,4.699999809265137,"11,518",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-400.png,2,22,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,513172,2935028,Anveshan Cold Pressed Black Mustard Oil,Anveshan Cold Pressed Black Mustard Oil,Anveshan,1 ltr,,400.0,314.0,"21%
+OFF",1,False,4.699999809265137,"3,578",https://cdn.grofers.com/da/cms-assets/cms/product/18079486-7936-4c25-8732-6b868e59c5e7.png,3,23,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,121787,190995,Dalda Refined Groundnut Oil,Dalda Refined Groundnut Oil,Dalda,1 ltr,,260.0,228.0,"12%
+OFF",4,False,4.699999809265137,"5,805",https://cdn.grofers.com/da/cms-assets/cms/product/7d61d1e5-55a2-4729-8f78-01dda323ebf5.png,4,24,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,488304,2131718,Saffola Gold Blend of Rice Bran & Corn Blended Cooking Oil,Saffola Gold Blend of Rice Bran & Corn Blended Cooking Oil,Saffola,1.82 kg,,495.0,409.0,"17%
+OFF",4,False,4.699999809265137,"6,657",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786616218118-313.png,5,25,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,24173,1984852,Del Monte Extra Virgin Olive Oil,Del Monte Extra Virgin Olive Oil,Del Monte,250 ml,,749.0,299.0,"60%
+OFF",4,False,4.599999904632568,"2,851",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782418901156-24.png,6,26,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,35032,190624,Dalda Kachi Ghani Mustard Oil,Dalda Kachi Ghani Mustard Oil,Dalda,1 ltr,,236.0,214.0,"9%
+OFF",4,False,4.599999904632568,"26,055",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770294054402-66.png,7,27,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,524661,732572,Figaro Pure Olive Oil,Figaro Pure Olive Oil,Figaro,100 ml,,225.0,206.0,"8%
+OFF",6,False,4.599999904632568,"10,132",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785396792698-259.png,8,28,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,569894,1897255,Fortune Kachi Ghani Pure Mustard Oil,Fortune Kachi Ghani Pure Mustard Oil,Fortune,1.82 kg,,566.0,476.0,"15%
+OFF",1,False,4.599999904632568,"7,525",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771591553045-14.png,9,29,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,479581,525195,Pansari Kacchi Ghani Mustard Oil,Pansari Kacchi Ghani Mustard Oil,Pansari,1 ltr,,235.0,221.0,"5%
+OFF",9,False,4.5,"9,762",https://cdn.grofers.com/da/cms-assets/cms/product/07d85c99-c974-4339-b4a2-b414e8115cba.png,10,30,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,673131,3444881,Saffola Cold Pressed Groundnut Oil /Peanut Oil,Saffola Cold Pressed Groundnut Oil /Peanut Oil,Saffola,1 ltr,,450.0,299.0,"33%
+OFF",3,False,4.800000190734863,"1,888",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774858847914-106.png,1,31,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,22371,2979844,TilSona Gold Gingelly/ Sesame Oil,TilSona Gold Gingelly/ Sesame Oil,TilSona,500 ml,,250.0,240.0,,6,False,4.599999904632568,"4,993",https://cdn.grofers.com/da/cms-assets/cms/product/aa70c758-0058-4ef4-81e9-15ea94c26141.png,2,32,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,513174,2514194,Anveshan Cold Pressed Groundnut Oil,Anveshan Cold Pressed Groundnut Oil,Anveshan,1 ltr,,425.0,341.0,"19%
+OFF",1,False,4.699999809265137,"4,110",https://cdn.grofers.com/da/cms-assets/cms/product/e2e53341-8230-4e73-b897-67175d6d1ab8.png,3,33,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,528706,3319039,Jivo Pomace Olive Oil,Jivo Pomace Olive Oil,Jivo,1 ltr,,1049.0,468.0,"55%
+OFF",4,False,4.699999809265137,"4,123",https://cdn.grofers.com/da/cms-assets/cms/product/f3c384f7-98fd-4766-8b85-6d3e1904e26d.png,4,34,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,112320,1790150,Max Care Cold Pressed Virgin Coconut Oil,Max Care Cold Pressed Virgin Coconut Oil,Max Care,250 ml,,325.0,268.0,"17%
+OFF",5,False,4.599999904632568,"7,986",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1773288376130-274.png,5,35,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,15521,1786093,Dhara Filtered Groundnut Oil (0% Trans Fat),Dhara Filtered Groundnut Oil (0% Trans Fat),Dhara,1 ltr,,250.0,249.0,,2,False,4.400000095367432,"14,262",https://cdn.grofers.com/da/cms-assets/cms/product/a9a4662a-14e1-49df-8b89-21753f4f548e.png,6,36,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,755422,2624761,Fortune Premio Cold Pressed Mustard Oil,Fortune Premio Cold Pressed Mustard Oil,Fortune,1 ltr,,425.0,289.0,"32%
+OFF",4,False,4.699999809265137,700,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776170193370-343.png,7,37,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,406592,3368102,Jivo Extra Light Olive Oil,Jivo Extra Light Olive Oil,Jivo,1 ltr,,1499.0,613.0,"59%
+OFF",3,False,4.599999904632568,"1,754",https://cdn.grofers.com/da/cms-assets/cms/product/f954fa60-12ed-49db-ba14-f54bca6cf716.png,8,38,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,18720,2508501,Oleev Active Olive & Rice Bran Multi-Source Blended Cooking Oil,Oleev Active Olive & Rice Bran Multi-Source Blended Cooking Oil,Oleev,1 ltr,,275.0,268.0,,3,False,4.599999904632568,"4,797",https://cdn.grofers.com/da/cms-assets/cms/product/44cc865a-96b6-4456-a9c9-460166d3344c.png,9,39,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,11222,190442,Leonardo Pomace Olive Oil,Leonardo Pomace Olive Oil,Leonardo,5 ltr,,4750.0,2210.0,"53%
+OFF",4,False,4.5,424,https://cdn.grofers.com/da/cms-assets/cms/product/02cb388a-3cb9-4a94-a0b6-0b9d794f23e1.png,10,40,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,365685,465033,Pansari Kachi Ghani Mustard Oil,Pansari Kachi Ghani Mustard Oil,Pansari,5 ltr,,1190.0,1051.0,"11%
+OFF",4,False,4.599999904632568,"9,779",https://cdn.grofers.com/da/cms-assets/cms/product/df8b140c-d77a-41fe-a64e-c6fc903eda82.png,1,41,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,55512,190715,Bail Kolhu Kachi Ghani Mustard Oil,Bail Kolhu Kachi Ghani Mustard Oil,Bail Kolhu,1 ltr,,238.0,223.0,"6%
+OFF",4,False,4.699999809265137,"6,423",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775023416545-777.png,2,42,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,35034,338398,Dalda Refined Soyabean Oil,Dalda Refined Soyabean Oil,Dalda,1 ltr,,197.0,169.0,"14%
+OFF",3,False,4.5,"15,477",https://cdn.grofers.com/da/cms-assets/cms/product/c49a6b25-8870-427f-ac30-308528c41d52.png,3,43,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,432153,2609802,Fortune Xpert Pro Immunity Blended Cooking Oil,Fortune Xpert Pro Immunity Blended Cooking Oil,Fortune Xpert,1 ltr,,240.0,182.0,"24%
+OFF",2,False,4.400000095367432,"8,673",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1772169697746-76.png,4,44,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,673119,3448754,Saffola Kachi Ghani Cold Pressed Mustard Oil / Sarso Oil,Saffola Kachi Ghani Cold Pressed Mustard Oil / Sarso Oil,Saffola,1 ltr,,320.0,229.0,"28%
+OFF",4,False,4.800000190734863,"1,739",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774858847914-89.png,5,45,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,95463,1992222,Borges Extra Light Olive Oil for Indian Cooking,Borges Extra Light Olive Oil for Indian Cooking,Borges,500 ml,,1300.0,567.0,"56%
+OFF",3,False,4.699999809265137,"1,235",https://cdn.grofers.com/da/cms-assets/cms/product/69d1c0e3-bad3-4a6d-9332-6d0c29dac8de.png,6,46,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,345112,2292308,Organic Tattva Organic Cold Pressed Mustard Oil,Organic Tattva Organic Cold Pressed Mustard Oil,Organic Tattva,1 ltr,,440.0,269.0,"38%
+OFF",4,False,4.599999904632568,"3,046",https://cdn.grofers.com/da/cms-assets/cms/product/22b11dd9-8ee9-437f-b5ec-53bb847fbceb.png,7,47,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,488306,2133341,Saffola Gold Corn & Rice Bran Blended Cooking Oil - Free 1 l Pouch,Saffola Gold Corn & Rice Bran Blended Cooking Oil - Free 1 l Pouch,Saffola,6 ltr,,1320.0,1225.0,"7%
+OFF",2,False,4.099999904632568,"8,861",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786616218118-327.png,8,48,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,538602,2519484,Two Brothers Black Cold Pressed Mustard Oil,Two Brothers Black Cold Pressed Mustard Oil,Two Brothers,1 ltr,,425.0,343.0,"19%
+OFF",3,False,4.300000190734863,334,https://cdn.grofers.com/da/cms-assets/cms/product/cde58c5e-5b05-4151-94d6-38d1f1b3a030.png,9,49,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,526194,3368366,Figaro Extra Light Olive Oil for Indian Cooking,Figaro Extra Light Olive Oil for Indian Cooking,Figaro,1 ltr,,1899.0,1057.0,"44%
+OFF",4,False,4.400000095367432,604,https://cdn.grofers.com/da/cms-assets/cms/product/2c05955d-c00a-4209-ba75-becbd5c95f91.png,10,50,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,5069,628663,Figaro Pure Olive Oil,Figaro Pure Olive Oil,Figaro,200 ml,,399.0,372.0,"6%
+OFF",6,False,4.699999809265137,"7,366",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775108685512-503.png,1,51,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,14626,190464,Fortune Sunlite Refined Sunflower Oil,Fortune Sunlite Refined Sunflower Oil,Fortune,4 kg,,1250.0,924.0,"26%
+OFF",4,False,4.699999809265137,"17,302",https://cdn.grofers.com/da/cms-assets/cms/product/5b963c9e-c87d-4df7-949b-9709e0093672.png,2,52,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,499737,1299661,KLF Tilnad Gingelly/ Sesame Oil,KLF Tilnad Gingelly/ Sesame Oil,KLF,500 ml,,248.0,210.0,"15%
+OFF",3,False,4.699999809265137,"5,975",https://cdn.grofers.com/da/cms-assets/cms/product/74703fb4-a2f1-41a6-85c4-7d85cb169d41.png,3,53,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,300986,191427,Mahakosh Kachi Ghani Mustard Oil,Mahakosh Kachi Ghani Mustard Oil,Mahakosh,850 g,,244.0,224.0,"8%
+OFF",2,False,4.599999904632568,"2,911",https://cdn.grofers.com/da/cms-assets/cms/product/335408fb-4416-4162-b0e6-ebacac285046.png,4,54,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,457384,3044382,Natureland Organics Organic Cold Pressed Mustard Oil,Natureland Organics Organic Cold Pressed Mustard Oil,Natureland Organics,1 ltr,,375.0,261.0,"30%
+OFF",2,False,4.699999809265137,"4,610",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1779095383481-277.png,5,55,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,651286,2519486,Rosier Black Cold Pressed Mustard Oil,Rosier Black Cold Pressed Mustard Oil,Rosier,1 ltr,,390.0,320.0,"17%
+OFF",2,False,4.599999904632568,57,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776922708633-316.png,6,56,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,3509,2981359,Borges Cold Pressed Extra Virgin Olive Oil 250 ml,Borges Cold Pressed Extra Virgin Olive Oil 250 ml,Borges,250 ml,,550.0,355.0,"35%
+OFF",5,False,4.699999809265137,"2,360",https://cdn.grofers.com/da/cms-assets/cms/product/81e8f1c7-8f2a-4f37-acd1-e4608edfb012.png,7,57,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,35031,190623,Dalda Kachi Ghani Mustard Oil,Dalda Kachi Ghani Mustard Oil,Dalda,5 ltr,,1210.0,1042.0,"13%
+OFF",3,False,4.599999904632568,"4,972",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1772000974853-98.png,8,58,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,597151,2207065,Dalda Physically Refined Rice Bran Oil,Dalda Physically Refined Rice Bran Oil,Dalda,910 g,,210.0,173.0,"17%
+OFF",2,False,4.199999809265137,"6,481",https://cdn.grofers.com/da/cms-assets/cms/product/20d809f2-61de-4980-8fc3-7b92021ddbbb.png,9,59,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,108937,1786100,Dhara Kachi Ghani Mustard Oil (0% Trans Fat),Dhara Kachi Ghani Mustard Oil (0% Trans Fat),Dhara,1 ltr,,250.0,221.0,"11%
+OFF",4,False,4.699999809265137,"36,762",https://cdn.grofers.com/da/cms-assets/cms/product/565ec0f2-7b3e-48c0-96a4-9887cb6a4c0f.png,10,60,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,432154,2519413,Fortune Xpert Pro Immunity Blended Cooking Oil,Fortune Xpert Pro Immunity Blended Cooking Oil,Fortune Xpert,5 ltr,,1200.0,896.0,"25%
+OFF",3,False,4.400000095367432,"1,078",https://cdn.grofers.com/da/cms-assets/cms/product/0c3eb88b-fcd6-4751-9895-c5b8a5bc8b6e.png,1,61,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,697644,2230420,Indic Wisdom Cold Pressed Mustard Oil,Indic Wisdom Cold Pressed Mustard Oil,Indic Wisdom,1 ltr,,350.0,249.0,"28%
+OFF",3,False,4.5,606,https://cdn.grofers.com/da/cms-assets/cms/product/630efc61-d221-4357-98f0-6b0c2c93cac4.png,2,62,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,11305,1323685,Oleev Kitchen Pomace Olive Oil,Oleev Kitchen Pomace Olive Oil,Oleev Kitchen,1 ltr,,1200.0,424.0,"64%
+OFF",3,False,4.400000095367432,"2,407",https://cdn.grofers.com/da/cms-assets/cms/product/8d8b8c7d-2b4c-420d-bbbf-29e0710e3a69.png,3,63,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,782855,2876027,Patanjali Groundnut Oil,Patanjali Groundnut Oil,Patanjali,1 ltr,,225.0,211.0,"6%
+OFF",3,False,4.599999904632568,911,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778132450943-101.png,4,64,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,780824,3172030,Patanjali Mustard Oil Kachi Ghani (Cold Pressed),Patanjali Mustard Oil Kachi Ghani (Cold Pressed),Patanjali,1 ltr,,245.0,220.0,"10%
+OFF",2,False,4.599999904632568,"1,650",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1777636668246-69.png,5,65,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,38,959955,Borges Extra Light Olive Oil for Indian Cooking,Borges Extra Light Olive Oil for Indian Cooking,Borges,1 ltr,,2200.0,1109.0,"49%
+OFF",3,False,4.599999904632568,"2,065",https://cdn.grofers.com/da/cms-assets/cms/product/d280acc1-5549-4657-b047-91f7179ac6f5.png,6,66,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,190512,1786104,Dhara Filtered Groundnut Oil (0% Trans Fat),Dhara Filtered Groundnut Oil (0% Trans Fat),Dhara,1 ltr,,255.0,247.0,,4,False,4.400000095367432,686,https://cdn.grofers.com/da/cms-assets/cms/product/a47328f8-ae29-4f81-84ef-2c00412f2255.png,7,67,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,616576,1789549,Tata Simply Better Cold Pressed Sesame Oil,Tata Simply Better Cold Pressed Sesame Oil,Tata Simply Better,500 ml,,340.0,299.0,"12%
+OFF",2,False,4.699999809265137,"1,529",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-466.png,8,68,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,544593,3108893,Tata Simply Better Cold Pressed Sesame Oil /Til Oil,Tata Simply Better Cold Pressed Sesame Oil /Til Oil,Tata Simply Better,1 ltr,,619.0,519.0,"16%
+OFF",3,False,4.599999904632568,"1,434",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-388.png,9,69,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,490799,2132059,Conscious Food Natural Sesame Oil,Conscious Food Natural Sesame Oil,Conscious Food,1 ltr,,600.0,452.0,"24%
+OFF",3,False,4.099999904632568,188,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770619374221-1512.png,10,70,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,790391,2934239,Janmay Farmfresh Filtered Groundnut Oil,Janmay Farmfresh Filtered Groundnut Oil,Janmay,1 ltr,,230.0,193.0,"16%
+OFF",2,False,4.5,163,https://cdn.grofers.com/da/cms-assets/cms/product/4fc91deabcb34baca68ad0d8a74ae287.png,1,71,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,492192,2156165,Two Brothers Woodpressed Single-Filtered Groundnut Oil,Two Brothers Woodpressed Single-Filtered Groundnut Oil,Two Brothers,1 ltr,,465.0,387.0,"16%
+OFF",2,False,4.199999809265137,369,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1787030342804-93.png,2,72,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,779657,2837894,Baba Ji Kachi Ghani Mustard Oil,Baba Ji Kachi Ghani Mustard Oil,Baba Ji,1 ltr,,300.0,205.0,"31%
+OFF",13,False,4.5,"1,173",https://cdn.grofers.com/da/cms-assets/cms/product/99c3e2de-04cc-4db9-b4d1-3be8fa1d9f88.png,3,73,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,55513,1914813,Bail Kolhu Kachi Ghani Pouch Mustard Oil,Bail Kolhu Kachi Ghani Pouch Mustard Oil,Bail Kolhu,1 ltr,,231.0,217.0,"6%
+OFF",2,False,4.699999809265137,"28,671",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775023416545-789.png,4,74,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,1433800,3308381,Chancellor Kachi Ghani Mustard Oil,Chancellor Kachi Ghani Mustard Oil,Chancellor,1 ltr,,353.0,215.0,"39%
+OFF",4,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/132f0a3706d7452aa917c5bca1cac871.png,5,75,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,524274,730519,Dabur Cold Pressed Groundnut Oil,Dabur Cold Pressed Groundnut Oil,Dabur,1 ltr,,499.0,329.0,"34%
+OFF",3,False,4.400000095367432,714,https://cdn.grofers.com/da/cms-assets/cms/product/5947fb3f-a241-4eff-b519-24869aefe408.png,6,76,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,569985,2327945,Fortune Refined Soyabean Oil,Fortune Refined Soyabean Oil,Fortune,2 ltr,,410.0,350.0,"14%
+OFF",4,False,4.699999809265137,"8,316",https://cdn.grofers.com/da/cms-assets/cms/product/5a2a5bbb-5467-407d-b919-31f6dae8364f.png,7,77,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,127064,335896,Fortune Soya Health Refined Soyabean Oil,Fortune Soya Health Refined Soyabean Oil,Fortune,5 ltr,,1035.0,880.0,"14%
+OFF",3,False,4.699999809265137,"11,722",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785844587333-174.png,8,78,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,1402297,3190829,Fortune Yellow Mustard Oil,Fortune Yellow Mustard Oil,Fortune,1 ltr,,300.0,237.0,"21%
+OFF",3,False,4.400000095367432,101,https://cdn.grofers.com/da/cms-assets/cms/product/5b3a0c84a3d74485bbe129f9d2e7ff2f.png,9,79,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,705062,2293627,Himalayan Yellow Mustard Oil,Himalayan Yellow Mustard Oil,Himalayan,1 ltr,,449.0,349.0,"22%
+OFF",2,False,4.599999904632568,152,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782205883695-54.png,10,80,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,407851,1034182,Jivo Cold Pressed Canola Oil,Jivo Cold Pressed Canola Oil,Jivo,1 ltr,,375.0,304.0,"18%
+OFF",4,False,4.699999809265137,"3,726",https://cdn.grofers.com/da/cms-assets/cms/product/04714ed1-d955-420d-866b-3fa300721932.png,1,81,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,567142,1104728,KLF Coconad 100 % Edible Coconut Oil,KLF Coconad 100 % Edible Coconut Oil,KLF Coconad,900 ml,,365.0,326.0,"10%
+OFF",1,False,4.599999904632568,"2,436",https://cdn.grofers.com/da/cms-assets/cms/product/2f49f393-6ee6-4de6-a89f-47aaab934f26.png,2,82,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,11221,190441,Leonardo Pomace Olive Oil,Leonardo Pomace Olive Oil,Leonardo,1 ltr,,1800.0,522.0,"71%
+OFF",1,False,4.300000190734863,550,https://cdn.grofers.com/da/cms-assets/cms/product/b9141104-20d9-4a52-9729-d2f983b46095.png,3,83,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,102801,190522,Nature Fresh Kachi Ghani Pure Mustard Oil,Nature Fresh Kachi Ghani Pure Mustard Oil,Nature Fresh,840 g,,255.0,213.0,"16%
+OFF",8,False,4.599999904632568,"1,920",https://cdn.grofers.com/da/cms-assets/cms/product/4d3458e9-69db-411f-8f6a-31be7a3d3b05.png,4,84,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,487647,1287983,Oreal Yellow Cold Pressed Mustard Oil (From the House of Pansari),Oreal Yellow Cold Pressed Mustard Oil (From the House of Pansari),Oreal,1 ltr,,325.0,282.0,"13%
+OFF",3,False,4.5,"1,047",https://cdn.grofers.com/da/cms-assets/cms/product/2653b3e1-5872-4f55-b09a-5b5cbfe7ae1d.png,5,85,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,664245,2082687,Sundrop Refined Sunflower Oil,Sundrop Refined Sunflower Oil,Sundrop,2 x 850 ml,,500.0,485.0,,4,False,4.599999904632568,"3,887",https://cdn.grofers.com/da/cms-assets/cms/product/6f9ab633-e398-42c1-bbcc-bba70fccb371.png,6,86,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,616570,2554469,Tata Simply Better Cold Pressed Groundnut Oil / Peanut Oil,Tata Simply Better Cold Pressed Groundnut Oil / Peanut Oil,Tata Simply Better,5 ltr,,2099.0,1789.0,"14%
+OFF",3,False,4.599999904632568,917,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-436.png,7,87,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,616584,3108904,Tata Simply Better Cold Pressed Sunflower Oil,Tata Simply Better Cold Pressed Sunflower Oil,Tata Simply Better,1 ltr,,599.0,509.0,"15%
+OFF",3,False,4.599999904632568,579,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-490.png,8,88,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,1443532,3325264,Amor do Vale The Culinary Connoisseur Diwali Gift Box,Amor do Vale The Culinary Connoisseur Diwali Gift Box,Amor do Vale,1 pack,,5996.0,3489.0,"41%
+OFF",25,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/14fe7132-9ba6-44d8-8e33-7e0dbfd50e20.png,9,89,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,507454,1991084,Anveshan Cold Pressed Black Sesame Oil,Anveshan Cold Pressed Black Sesame Oil,Anveshan,500 ml,,365.0,329.0,"9%
+OFF",2,False,4.599999904632568,"1,510",https://cdn.grofers.com/da/cms-assets/cms/product/f80de29f-326f-4b10-85cf-27c20d9007cb.png,10,90,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,513177,2514198,Anveshan Cold Pressed Sunflower Oil,Anveshan Cold Pressed Sunflower Oil,Anveshan,1 ltr,,475.0,430.0,"9%
+OFF",3,False,4.699999809265137,"1,991",https://cdn.grofers.com/da/cms-assets/cms/product/93443a92-befa-4f6a-abce-1c0d86eee9af.png,1,91,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,482181,2452662,Conscious Food Cold Pressed Sunflower Oil,Conscious Food Cold Pressed Sunflower Oil,Conscious Food,1 ltr,,475.0,371.0,"21%
+OFF",3,False,4.300000190734863,410,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770619374221-1482.png,2,92,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,37,190514,Del Monte Extra Virgin Olive Oil,Del Monte Extra Virgin Olive Oil,Del Monte,500 ml,,1499.0,578.0,"61%
+OFF",2,False,4.599999904632568,630,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782418901156-10.png,3,93,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,109135,1245438,Emami Healthy & Tasty Physically Refined Rice Bran Oil,Emami Healthy & Tasty Physically Refined Rice Bran Oil,Emami Healthy & Tasty,910 g,,210.0,186.0,"11%
+OFF",1,False,4.699999809265137,"30,774",https://cdn.grofers.com/da/cms-assets/cms/product/0af28a3d-5121-495a-a157-c4efd05ff05f.png,4,94,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,112116,735313,Emami Healthy & Tasty Refined Soyabean Oil (Ultra Lite),Emami Healthy & Tasty Refined Soyabean Oil (Ultra Lite),Emami Healthy & Tasty,730 g,,185.0,174.0,"5%
+OFF",5,False,4.599999904632568,"28,289",https://cdn.grofers.com/da/cms-assets/cms/product/7b3025cc-7e68-4511-bd45-66908855ba55.png,5,95,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,402144,412213,Freedom Groundnut Oil,Freedom Groundnut Oil,Freedom,1 ltr,,220.0,206.0,"6%
+OFF",1,False,4.699999809265137,"10,056",https://cdn.grofers.com/da/cms-assets/cms/product/7542b677-ad96-476a-af51-9b32db6069a8.png,6,96,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,759618,2681877,Gulab Kachi Ghani Cold Pressed Mustard Oil (Kachi Ghani Sarso Tel),Gulab Kachi Ghani Cold Pressed Mustard Oil (Kachi Ghani Sarso Tel),Gulab,1 ltr,,299.0,225.0,"24%
+OFF",3,False,4.400000095367432,521,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780033780141-249.png,7,97,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,425776,1925849,Gulab Premium Cold Pressed Groundnut Oil,Gulab Premium Cold Pressed Groundnut Oil,Gulab,1 ltr,,490.0,345.0,"29%
+OFF",1,False,4.400000095367432,"4,152",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1781771069191-144.png,8,98,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,11214,706452,Nature Fresh Refined Soyabean Oil,Nature Fresh Refined Soyabean Oil,Nature Fresh,750 g,,195.0,171.0,"12%
+OFF",3,False,4.5,"6,812",https://cdn.grofers.com/da/cms-assets/cms/product/5fe7e1ba-cff4-4daf-9e2c-40ca5788e808.png,9,99,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,18721,2288482,Oleev Active Olive & Rice Bran Multi-Source Blended Cooking Oil,Oleev Active Olive & Rice Bran Multi-Source Blended Cooking Oil,Oleev,5 ltr,,1499.0,1360.0,"9%
+OFF",2,False,4.699999809265137,"2,600",https://cdn.grofers.com/da/cms-assets/cms/product/0c5a60d2-e19d-47a8-9791-2abf3f7f949a.png,10,100,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,43307,1323690,Oleev Kitchen Pomace Olive Oil,Oleev Kitchen Pomace Olive Oil,Oleev Kitchen,5 ltr,,4499.0,2182.0,"51%
+OFF",2,False,4.699999809265137,980,https://cdn.grofers.com/da/cms-assets/cms/product/4ab682e5-6271-4969-bbab-3479bf2d3a65.png,1,101,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,488305,2131720,Saffola Gold Corn & Rice Bran Refined Blended Cooking Oil,Saffola Gold Corn & Rice Bran Refined Blended Cooking Oil,Saffola,2.73 kg,,675.0,650.0,,2,False,4.699999809265137,"3,095",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786616218118-320.png,2,102,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,22357,777074,Sunrich Refined Sunflower Oil,Sunrich Refined Sunflower Oil,Sunrich,750 g,,214.0,179.0,"16%
+OFF",2,False,4.5,"6,634",https://cdn.grofers.com/da/cms-assets/cms/product/7e2ae342-1f37-4d50-9b8a-425d27c5de87.png,3,103,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,707459,3395074,Vedriti Wood Cold Pressed Groundnut Oil,Vedriti Wood Cold Pressed Groundnut Oil,Vedriti,1 ltr,,399.0,336.0,"15%
+OFF",1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/61d4ee25-4e8a-4ce4-a2d8-01a1fe8ef109.png,4,104,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,513180,2519480,Anveshan Yellow Cold Pressed Mustard Oil,Anveshan Yellow Cold Pressed Mustard Oil,Anveshan,1 ltr,,545.0,490.0,"10%
+OFF",3,False,4.5,512,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1773731588465-219.png,5,105,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,83166,624751,Del Monte Pomace Olive Oil,Del Monte Pomace Olive Oil,Del Monte,500 ml,,700.0,399.0,"43%
+OFF",2,False,4.400000095367432,874,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782418901156-48.png,6,106,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,142582,735324,Emami Healthy & Tasty Kachi Ghani Mustard Oil,Emami Healthy & Tasty Kachi Ghani Mustard Oil,Emami Healthy & Tasty,910 g,,235.0,215.0,"8%
+OFF",4,False,4.599999904632568,970,https://cdn.grofers.com/da/cms-assets/cms/product/9b2b0472-f066-4581-bf17-a3e04a3a6e73.png,7,107,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,9349,190432,Figaro Extra Virgin Olive Oil,Figaro Extra Virgin Olive Oil,Figaro,250 ml,,599.0,351.0,"41%
+OFF",1,False,4.599999904632568,"7,038",https://cdn.grofers.com/da/cms-assets/cms/product/74c70317-c7cb-42d2-9841-debbaf78a40a.png,8,108,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,67623,3230399,Gulab Filtered Groundnut Oil,Gulab Filtered Groundnut Oil,Gulab,1 ltr,,271.0,223.0,"17%
+OFF",2,False,4.400000095367432,73,https://cdn.grofers.com/da/cms-assets/cms/product/d3a1448e-b3cf-4ab7-9071-a7cce0912620.png,9,109,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,518644,1925845,Gulab Premium Cold Pressed Groundnut Oil,Gulab Premium Cold Pressed Groundnut Oil,Gulab,5 ltr,,2050.0,1389.0,"32%
+OFF",1,False,4.699999809265137,"2,596",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1769665649676-147.png,10,110,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,518648,1925852,Gulab Premium Cold Pressed Mustard Oil,Gulab Premium Cold Pressed Mustard Oil,Gulab,1 ltr,,350.0,256.0,"26%
+OFF",1,False,4.300000190734863,"2,010",https://cdn.grofers.com/da/cms-assets/cms/product/2b33bdf0-0f9f-429f-a672-1e0faf2409b3.png,1,111,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,975768,3057308,Haldiva Cold Pressed Mustard Oil,Haldiva Cold Pressed Mustard Oil,Haldiva,1 ltr,,399.0,279.0,"30%
+OFF",3,False,5,30,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785586688200-172.png,2,112,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,747545,2713869,Impressed Cold Pressed Extra Virgin Coconut Oil,Impressed Cold Pressed Extra Virgin Coconut Oil,Impressed,500 ml,,595.0,495.0,"16%
+OFF",3,False,4.599999904632568,30,https://cdn.grofers.com/da/cms-assets/cms/product/7e88a817-b1a4-42bc-b06e-e67ee3eec816.png,3,113,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,486360,2519854,Kapiva Kerala Cold Pressed Virgin Coconut Oil,Kapiva Kerala Cold Pressed Virgin Coconut Oil,Kapiva,500 ml,,499.0,446.0,"10%
+OFF",2,False,4.699999809265137,"3,135",https://cdn.grofers.com/da/cms-assets/cms/product/6a4a4463-0bb2-402b-a902-eb591bb0c5f0.png,4,114,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,346886,3237629,"Organic India, A TATA Product - Organic Cold Pressed Virgin Coconut Oil","Organic India, A TATA Product - Organic Cold Pressed Virgin Coconut Oil","Organic India, A TATA Product -",500 ml,,625.0,447.0,"28%
+OFF",2,False,4.599999904632568,"1,195",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1779172331442-17.png,5,115,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,359147,409433,Patanjali Fortified Rice Bran Oil,Patanjali Fortified Rice Bran Oil,Patanjali,1 ltr,,,195.0,,3,False,4.599999904632568,"3,761",https://cdn.grofers.com/da/cms-assets/cms/product/4c416308-25d4-4941-a5ca-53dce529aa55.png,6,116,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,34718,2133035,Saffola Active Rice Bran & Soyabean Blended Cooking Oil,Saffola Active Rice Bran & Soyabean Blended Cooking Oil,Saffola,4.25 kg,,1040.0,887.0,"14%
+OFF",3,False,4.699999809265137,"3,849",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786843918347-49.png,7,117,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,410619,3177502,Saffola Total Rice Bran & Sunflower Blended Cooking Oil,Saffola Total Rice Bran & Sunflower Blended Cooking Oil,Saffola,1 ltr,,270.0,253.0,"6%
+OFF",1,False,4.5,"4,911",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786977877773-246.png,8,118,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,616579,1902978,Tata Simply Better Cold Pressed Virgin Coconut Oil,Tata Simply Better Cold Pressed Virgin Coconut Oil,Tata Simply Better,500 ml,,499.0,439.0,"12%
+OFF",2,False,4.5,"1,119",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-478.png,9,119,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,15795,3325449,Tez Kachchi Ghani Premium Mustard Oil,Tez Kachchi Ghani Premium Mustard Oil,Tez,1 ltr,,240.0,224.0,"6%
+OFF",4,False,4.400000095367432,"1,075",https://cdn.grofers.com/da/cms-assets/cms/product/77743e90-6be3-4f2b-9d3e-719c4420a00b.png,10,120,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,564366,2947421,Anveshan Extra Virgin Olive Oil,Anveshan Extra Virgin Olive Oil,Anveshan,250 ml,,570.0,279.0,"51%
+OFF",1,False,4.599999904632568,"1,484",https://cdn.grofers.com/da/cms-assets/cms/product/8d3f5d1a-d958-44cc-973d-602bd9067586.png,1,121,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,1443044,3383392,Bertolli Airfryer Olive Oil Cooking Spray,Bertolli Airfryer Olive Oil Cooking Spray,Bertolli,200 ml,,999.0,593.0,"40%
+OFF",1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/1a53db89b47c44c48c882696327ef55d.png,2,122,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,1238923,3058414,Bikaner Fresh Refined Groundnut Oil,Bikaner Fresh Refined Groundnut Oil,Bikaner Fresh,1 ltr,,420.0,219.0,"47%
+OFF",3,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/148cd8fb-1d66-42f9-bd1a-b176ae2811e7.png,3,123,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,40,2981655,Borges Cold Pressed Extra Virgin Olive Oil,Borges Cold Pressed Extra Virgin Olive Oil,Borges,500 ml,,1350.0,635.0,"52%
+OFF",2,False,4.699999809265137,"1,410",https://cdn.grofers.com/da/cms-assets/cms/product/cbfad4f9-5ed1-4c9f-a4ee-a5c6ec7f340e.png,4,124,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,13544,960358,Borges Extra Light Olive Oil for Indian Cooking,Borges Extra Light Olive Oil for Indian Cooking,Borges,5 ltr,,9600.0,4697.0,"51%
+OFF",3,False,3.799999952316284,207,https://cdn.grofers.com/da/cms-assets/cms/product/95dc084b-a0e5-453d-b651-2a8ff5c6fc93.png,5,125,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,482182,2452660,Conscious Food Cold Pressed Mustard Oil,Conscious Food Cold Pressed Mustard Oil,Conscious Food,1 ltr,,400.0,302.0,"24%
+OFF",1,False,4.400000095367432,535,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770619374221-1491.png,6,126,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,538945,2025822,Emami Healthy & Tasty Strong Kachchi Ghani Mustard Oil,Emami Healthy & Tasty Strong Kachchi Ghani Mustard Oil,Emami Healthy & Tasty,910 g,,235.0,216.0,"8%
+OFF",4,False,4.699999809265137,"12,524",https://cdn.grofers.com/da/cms-assets/cms/product/43fa266e-f4f3-4433-af95-6beac0043220.png,7,127,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,756939,2632759,Fortune Premio Extra Light Olive Oil,Fortune Premio Extra Light Olive Oil,Fortune,1 ltr,,1899.0,1053.0,"44%
+OFF",4,False,4.300000190734863,80,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776170193370-362.png,8,128,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,14627,530615,Fortune Rice Bran Oil,Fortune Rice Bran Oil,Fortune,4.35 kg,,1125.0,962.0,"14%
+OFF",2,False,4.699999809265137,"8,459",https://cdn.grofers.com/da/cms-assets/cms/product/e60ff50b-fa8f-4d7d-9fac-da0b455d2ff9.png,9,129,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,711208,190516,Gaia Extra Light Olive Oil,Gaia Extra Light Olive Oil,Gaia,500 ml,,849.0,469.0,"44%
+OFF",1,False,4.800000190734863,65,https://cdn.grofers.com/da/cms-assets/cms/product/a623a1b9-e8b9-4392-a94e-0f94a7fe11be.png,10,130,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,487912,1288107,Hamdard Pomace Olive Oil,Hamdard Pomace Olive Oil,Hamdard,1 ltr,,1100.0,379.0,"65%
+OFF",1,False,4.5,230,https://cdn.grofers.com/da/cms-assets/cms/product/6d11f94c-a3fd-44d5-87b5-a4e131add36f.png,1,131,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,505203,2408503,Indic Wisdom Wood Cold Pressed Groundnut Oil / Peanut Oil,Indic Wisdom Wood Cold Pressed Groundnut Oil / Peanut Oil,Indic Wisdom,1 ltr,,470.0,349.0,"25%
+OFF",1,False,4.699999809265137,"1,124",https://cdn.grofers.com/da/cms-assets/cms/product/74f09f29-e375-4ce8-b92e-e9c872f6de17.png,2,132,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,406593,1914859,Jivo Cold Pressed Canola Oil,Jivo Cold Pressed Canola Oil,Jivo,5 ltr,,1650.0,1476.0,"10%
+OFF",1,False,4.699999809265137,"3,726",https://cdn.grofers.com/da/cms-assets/cms/product/ce3e4e47-209e-4c06-92b7-e82adb510ba4.png,3,133,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,407561,1881874,Jivo Pomace Olive Oil,Jivo Pomace Olive Oil,Jivo,5 ltr,,4999.0,2359.0,"52%
+OFF",1,False,4.599999904632568,"4,046",https://cdn.grofers.com/da/cms-assets/cms/product/348e20e1-ef6f-4a2e-9414-59338397c1d0.png,4,134,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,797669,2966808,KLF Coconad Coconut Oil,KLF Coconad Coconut Oil,KLF Coconad,450 ml,,198.0,188.0,"5%
+OFF",2,False,4.5,251,https://cdn.grofers.com/da/cms-assets/cms/product/b8e370d459594648b7b6ba72f8f459f9.png,5,135,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,457382,2950782,Natureland Organics Organic Coconut Oil,Natureland Organics Organic Coconut Oil,Natureland Organics,400 ml,,550.0,416.0,"24%
+OFF",1,False,4.300000190734863,354,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1779388794911-676.png,6,136,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,378989,3409359,Oleev Smart Rice Bran & Sunflower Multi-Source Blended Cooking Oil,Oleev Smart Rice Bran & Sunflower Multi-Source Blended Cooking Oil,Oleev,850 g,,215.0,182.0,"15%
+OFF",2,False,4.400000095367432,"1,186",https://cdn.grofers.com/da/cms-assets/cms/product/98342349-af2c-4a74-a930-5d7c2f456639.png,7,137,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,481243,3237665,"Organic India, A TATA Product - Organic Cold Pressed Mustard Oil","Organic India, A TATA Product - Organic Cold Pressed Mustard Oil","Organic India, A TATA Product -",1 ltr,,419.0,306.0,"26%
+OFF",1,False,4.599999904632568,"1,314",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1775718265448-463.png,8,138,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,481355,2292108,Organic Tattva Organic Cold Pressed Groundnut Oil,Organic Tattva Organic Cold Pressed Groundnut Oil,Organic Tattva,1 ltr,,550.0,369.0,"32%
+OFF",4,False,4.599999904632568,852,https://cdn.grofers.com/da/cms-assets/cms/product/e73de7a7-ccab-438a-b6be-bca6ec14834a.png,9,139,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,729569,2992727,Sundrop Heart+ Rice Bran & Corn Refined Cooking Oil,Sundrop Heart+ Rice Bran & Corn Refined Cooking Oil,Sundrop,1 ltr,,,189.0,,4,False,4.400000095367432,"1,095",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1780372030572-639.png,10,140,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,89134,1913089,Sundrop Lite Blended Cooking Oil,Sundrop Lite Blended Cooking Oil,Sundrop,850 g,,255.0,245.0,,4,False,4.599999904632568,"4,856",https://cdn.grofers.com/da/cms-assets/cms/product/23965303-56ff-4b7c-8aee-f0e5bbfdb64e.png,1,141,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,47,190399,Sundrop Superlite Advanced Sunflower Oil,Sundrop Superlite Advanced Sunflower Oil,Sundrop,850 g,,295.0,285.0,,2,False,4.599999904632568,"5,218",https://cdn.grofers.com/da/cms-assets/cms/product/71f304e5-6d08-4ac1-ae9e-3b01e3ca43f4.png,2,142,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,544591,3108899,Tata Simply Better Pure Cold Pressed Virgin Coconut Oil,Tata Simply Better Pure Cold Pressed Virgin Coconut Oil,Tata,1 ltr,,899.0,749.0,"16%
+OFF",2,False,4.599999904632568,"1,410",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-376.png,3,143,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,443581,2798023,24 Mantra Organic Cold Pressed Mustard Oil,24 Mantra Organic Cold Pressed Mustard Oil,24 Mantra Organic,1 ltr,,500.0,453.0,"9%
+OFF",2,False,4.099999904632568,344,https://cdn.grofers.com/da/cms-assets/cms/product/2ec8dc7c-03d6-4352-b181-eefeb40115f6.png,4,144,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,286878,3152376,24 Mantra Organic - Cold Pressed Sunflower Oil,24 Mantra Organic - Cold Pressed Sunflower Oil,24 Mantra Organic,1 ltr,,550.0,352.0,"36%
+OFF",2,False,4.400000095367432,879,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776940564959-196.png,5,145,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,650027,1990760,Anveshan Groundnut Oil Cooking Spray,Anveshan Groundnut Oil Cooking Spray,Anveshan,200 ml,,500.0,361.0,"27%
+OFF",3,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/a36b275d-a98a-4245-9deb-deef6805301e.png,6,146,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,512559,1400471,Anveshan Wood Cold Pressed Coconut Oil,Anveshan Wood Cold Pressed Coconut Oil,Anveshan,500 ml,,550.0,400.0,"27%
+OFF",2,False,4.599999904632568,"1,168",https://cdn.grofers.com/da/cms-assets/cms/product/730fcd3f-cd52-4376-b456-b80222835aab.png,7,147,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,62020,628659,Bertolli Extra Virgin Olive Oil,Bertolli Extra Virgin Olive Oil,Bertolli,1 ltr,,2099.0,1199.0,"42%
+OFF",1,False,4.099999904632568,76,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1772432009525-1496.png,8,148,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,13538,2981362,Borges Cold-Pressed Extra Virgin Olive Oil 1 l,Borges Cold-Pressed Extra Virgin Olive Oil 1 l,Borges,1 ltr,,2300.0,1149.0,"50%
+OFF",1,False,4.599999904632568,949,https://cdn.grofers.com/da/cms-assets/cms/product/fddc801b-8e00-4e4a-b163-4508459deb40.png,9,149,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,633870,2519877,Coco Crush Oil Pulling Cold Pressed Coconut Oil,Coco Crush Oil Pulling Cold Pressed Coconut Oil,Coco Crush,100 ml,,245.0,239.0,,2,False,4.300000190734863,101,https://cdn.grofers.com/da/cms-assets/cms/product/fd930b84-89bf-481d-93bd-3a76b186d9bd.png,10,150,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,641367,3327444,Coco Crush Oil Pulling Mouthwash Cold Pressed Coconut Oil,Coco Crush Oil Pulling Mouthwash Cold Pressed Coconut Oil,Coco Crush,200 ml,,395.0,355.0,"10%
+OFF",2,False,4.300000190734863,101,https://cdn.grofers.com/da/cms-assets/cms/product/ad4e9f9b-88e8-4e56-9671-8f0f5327202e.png,1,151,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,1377543,3106006,Del Monte Classic Olive Oil,Del Monte Classic Olive Oil,Del Monte,100 ml,,150.0,142.0,"5%
+OFF",2,False,4.699999809265137,88,https://cdn.grofers.com/da/cms-assets/cms/product/99823fcd-29f0-416c-a3b1-b280879040eb.png,2,152,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,18581,190484,Dhara Life Refined Rice Bran Oil,Dhara Life Refined Rice Bran Oil,Dhara,1 ltr,,215.0,193.0,"10%
+OFF",3,False,4.5,"5,404",https://cdn.grofers.com/da/cms-assets/cms/product/cc905535-6104-4c14-ac5f-21ece8d8108e.png,3,153,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,539933,821093,Emami Healthy & Tasty Super Strong Kachchi Ghani Mustard Oil,Emami Healthy & Tasty Super Strong Kachchi Ghani Mustard Oil,Emami Healthy & Tasty,900 g,,257.0,230.0,"10%
+OFF",1,False,4.699999809265137,"2,760",https://cdn.grofers.com/da/cms-assets/cms/product/4976f5ff-1382-4897-8485-b5d2f3796b47.png,4,154,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,25358,1914894,Figaro Extra Virgin Olive Oil,Figaro Extra Virgin Olive Oil,Figaro,1 ltr,,1999.0,1165.0,"41%
+OFF",2,False,4.5,"1,416",https://cdn.grofers.com/da/cms-assets/cms/product/52ace981-0c00-4c4e-97c1-bdc7bb8af7bd.png,5,155,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,602102,3305261,Gramiyaa Wood Cold Pressed Groundnut Oil,Gramiyaa Wood Cold Pressed Groundnut Oil,Gramiyaa,500 ml,,280.0,197.0,"29%
+OFF",2,False,4.5,983,https://cdn.grofers.com/da/cms-assets/cms/product/6bcd78b1-9a0f-4b9b-95cf-fdda26394f61.png,6,156,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,518646,1787383,Gulab Cold Pressed Sesame Oil,Gulab Cold Pressed Sesame Oil,Gulab,1 ltr,,590.0,529.0,"10%
+OFF",1,False,4.5,"1,708",https://cdn.grofers.com/da/cms-assets/cms/product/675e3fb2-4070-47d2-99c9-a2395206698b.png,7,157,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,740916,2507670,Kanishk Kachi Ghani Pure Mustard Oil (sarso tel),Kanishk Kachi Ghani Pure Mustard Oil (sarso tel),Kanishk,1 ltr,,,220.0,,3,False,4.5,31,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1783452270937-132.png,8,158,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,61510,333764,King's Refined Soyabean Oil,King's Refined Soyabean Oil,King's,750 g,,180.0,158.0,"12%
+OFF",18,False,4.599999904632568,"38,543",https://cdn.grofers.com/da/cms-assets/cms/product/b6a841a3-2b2d-44d4-944f-84089622f756.png,9,159,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,689635,2185240,MAHARISHI ayurveda Cold Pressed Virgin Coconut Oil,MAHARISHI ayurveda Cold Pressed Virgin Coconut Oil,MAHARISHI ayurveda,500 ml,,725.0,555.0,"23%
+OFF",2,False,4.5,25,https://cdn.grofers.com/da/cms-assets/cms/product/842b148d-a31c-4218-9a45-0a70ed57d215.png,10,160,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,11216,190436,Nature Fresh Acti Lite Sunflower Oil,Nature Fresh Acti Lite Sunflower Oil,Nature Fresh,800 g,,200.0,197.0,,2,False,3.5999999046325684,559,https://cdn.grofers.com/da/cms-assets/cms/product/fc364f75-d80d-46e4-92c9-42bdd6093006.png,1,161,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,457383,2950777,Natureland Organics Organic Groundnut Oil,Natureland Organics Organic Groundnut Oil,Natureland Organics,1 ltr,,495.0,337.0,"31%
+OFF",2,False,4.599999904632568,"1,818",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1779436000182-16.png,2,162,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,567239,3416021,Oleev Gold Sunflower & Rice Bran Multi-Source Blended Cooking Oil,Oleev Gold Sunflower & Rice Bran Multi-Source Blended Cooking Oil,Oleev,5 ltr,,1299.0,1109.0,"14%
+OFF",1,False,4.699999809265137,90,https://cdn.grofers.com/da/cms-assets/cms/product/53b716bd-7904-4963-8710-fe04c5a40188.png,3,163,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,547470,2947831,Oreal Refined Groundnut Oil,Oreal Refined Groundnut Oil,Oreal,1 ltr,,290.0,237.0,"18%
+OFF",1,False,4.400000095367432,689,https://cdn.grofers.com/da/cms-assets/cms/product/c7391bd8-86d7-4105-adce-7a0ff2a3099a.png,4,164,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,711201,2882966,Postman Refined Groundnut Oil / Peanut Oil,Postman Refined Groundnut Oil / Peanut Oil,Postman,1 ltr,,300.0,295.0,,1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/43bbac4f-f3e6-4803-967c-6a0a9d8efd4d.png,5,165,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,673116,2126915,Saffola Cold Pressed Sesame Oil,Saffola Cold Pressed Sesame Oil,Saffola,1 ltr,,647.0,533.0,"17%
+OFF",1,False,4.5,264,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1774858847914-72.png,6,166,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,55,2133331,Saffola Tasty + Refined Rice Bran & Corn Blended Cooking Oil,Saffola Tasty + Refined Rice Bran & Corn Blended Cooking Oil,Saffola,900 ml,,210.0,190.0,"9%
+OFF",2,False,4.5,"3,931",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771221584742-515.png,7,167,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,38196,2133333,Saffola Tasty + Refined Rice bran & Corn Blended Cooking Oil,Saffola Tasty + Refined Rice bran & Corn Blended Cooking Oil,Saffola,4.1 kg,,975.0,892.0,"8%
+OFF",1,False,4.599999904632568,747,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771221584742-598.png,8,168,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,24621,3177505,Saffola Total Rice Bran & Sunflower Blended Cooking Oil,Saffola Total Rice Bran & Sunflower Blended Cooking Oil,Saffola,5 ltr,,1425.0,1186.0,"16%
+OFF",2,False,4.599999904632568,"2,246",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1786977877773-81.png,9,169,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,700480,2521402,Shree Aanantam Wood Pressed Rice Bran Oil,Shree Aanantam Wood Pressed Rice Bran Oil,Shree Aanantam,1 ltr,,800.0,499.0,"37%
+OFF",1,False,4.400000095367432,39,https://cdn.grofers.com/da/cms-assets/cms/product/af32d273-e5af-433b-85b3-397c7ef4760f.png,10,170,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,409324,190511,Sundrop Superlite Advanced Sunflower Oil,Sundrop Superlite Advanced Sunflower Oil,Sundrop,2.55 kg,,749.0,716.0,,5,False,4.599999904632568,"3,757",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785819661676-19.png,1,171,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,561209,2528053,Tata Simply Better Extra Virgin Olive Oil,Tata Simply Better Extra Virgin Olive Oil,Tata,1 ltr,,1449.0,1252.0,"13%
+OFF",2,False,4.5,"1,801",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785226658018-424.png,2,172,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,802639,3179268,Tata Simply Better Extra Virgin Olive Oil Cooking Spray,Tata Simply Better Extra Virgin Olive Oil Cooking Spray,Tata Simply Better,200 ml,,699.0,595.0,"14%
+OFF",1,False,,,https://cdn.grofers.com/da/cms-assets/cms/product/4ee7d2c8-bd6a-44ca-8159-6dcef86a5d45.png,3,173,False,
+"Oil, Ghee & Masala",45883,28.4,76.912,740325,2503955,The MMasala Box Co. Cold Pressed Mustard Oil (Pili sarson ka tel),The MMasala Box Co. Cold Pressed Mustard Oil (Pili sarson ka tel),The MMasala Box Co.,1 ltr,,450.0,280.0,"37%
+OFF",4,False,3.700000047683716,38,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778125257162-276.png,4,174,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,622736,2572474,True Story Organic Cold Pressed Groundnut Oil,True Story Organic Cold Pressed Groundnut Oil,True Story,1 ltr,,550.0,419.0,"23%
+OFF",2,False,4.300000190734863,99,https://cdn.grofers.com/da/cms-assets/cms/product/fbe3f407-6c73-4021-9bfa-4175a022c194.png,5,175,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,703994,335894,Fortune Soya Health Refined Soyabean Oil,Fortune Soya Health Refined Soyabean Oil,Fortune,1 ltr,,190.0,173.0,"8%
+OFF",50,False,4.699999809265137,1 lac,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785844587333-178.png,6,176,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,140576,2023274,Conscious Food Cold Pressed Sesame Oil,Conscious Food Cold Pressed Sesame Oil,Conscious Food,500 ml,,347.0,262.0,"24%
+OFF",2,False,4.199999809265137,642,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770619374221-1416.png,7,177,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,545244,1983851,Jivo Extra Light Olive Oil,Jivo Extra Light Olive Oil,Jivo,2 ltr,,2799.0,1223.0,"56%
+OFF",3,False,4.599999904632568,"1,754",https://cdn.grofers.com/da/cms-assets/cms/product/76ef936c-ffbd-461c-abdf-7e7e0cfe5b36.png,8,178,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,775490,2817390,Raag Gold Refined Palmolein Oil,Raag Gold Refined Palmolein Oil,Raag,1 ltr,,176.0,145.0,"17%
+OFF",1,False,4.5,"5,501",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1776441656482-37.png,9,179,False,
+"Oil, Ghee & Masala",35588,28.4,76.912,485959,2519852,Coco Soul Cold Pressed Virgin Coconut Oil,Coco Soul Cold Pressed Virgin Coconut Oil,Coco Soul,250 ml,,299.0,253.0,"15%
+OFF",2,False,4.599999904632568,"2,209",https://cdn.grofers.com/da/cms-assets/cms/product/51cc9ece-2196-4326-bf82-afbcd1cdb08c.png,10,180,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,12872,2056955,Amul Gold Full Cream Milk,Amul Gold Full Cream Milk,Amul,500 ml,,,38.0,,50,False,4.699999809265137,19.7 lac,https://cdn.grofers.com/da/cms-assets/cms/product/628c97e0-5ed4-425d-a667-1d3bfa6f0bde.png,1,1,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,19512,2056959,Amul Taaza Toned Milk,Amul Taaza Toned Milk,Amul,500 ml,,,31.0,,50,False,4.599999904632568,11.3 lac,https://cdn.grofers.com/da/cms-assets/cms/product/5734b087-3ad9-485f-bbe2-52079cd9e35d.png,2,2,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,522807,2057146,Amul Buffalo A2 Milk,Amul Buffalo A2 Milk,Amul,500 ml,,,43.0,,14,False,4.599999904632568,1.5 lac,https://cdn.grofers.com/da/cms-assets/cms/product/1ded64a0-9f20-4a1d-8211-156f221b377b.png,3,3,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,160704,2056984,Amul Cow Milk,Amul Cow Milk,Amul,500 ml,,,33.0,,8,False,4.599999904632568,3.5 lac,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770981407245-4.png,4,4,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,176,549012,Amul Taaza Homogenised Toned Milk,Amul Taaza Homogenised Toned Milk,Amul,1 ltr,,,80.0,,50,False,4.699999809265137,1.9 lac,https://cdn.grofers.com/da/cms-assets/cms/product/9a4088cc-db19-4add-b3ce-2edd4d09f4ae.png,5,5,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,34778,1910213,Amul Moti Toned Milk (90 Days Shelf Life),Amul Moti Toned Milk (90 Days Shelf Life),Amul,450 ml,,,33.0,,50,False,4.5,1.9 lac,https://cdn.grofers.com/da/cms-assets/cms/product/eb2ba2ce-96fd-43cb-acc0-2a04ff6b810d.png,6,6,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,206314,143225,Amul Lactose Free Milk,Amul Lactose Free Milk,Amul,250 ml,,,26.0,,50,False,4.599999904632568,1 lac,https://cdn.grofers.com/da/cms-assets/cms/product/87c1c525-750e-475f-91d1-f155026ddaa1.png,7,7,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,505525,3434350,Humpy Farms A2 Milk,Humpy Farms A2 Milk,Humpy Farms,500 ml,,49.0,46.0,"6%
+OFF",4,False,3.0999999046325684,"21,290",https://cdn.grofers.com/da/cms-assets/cms/product/9f3a7272-e63e-4532-8ad0-832a275b499b.png,8,8,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,179,143214,Amul Gold Milk,Amul Gold Milk,Amul,1 ltr,,,83.0,,27,False,4.699999809265137,1.2 lac,https://cdn.grofers.com/da/cms-assets/cms/product/8b6b5194-6eaa-4db2-9257-2d27ad931303.png,9,9,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,113945,299768,Amul Taaza Toned Milk,Amul Taaza Toned Milk,Amul,200 ml,,,18.0,,50,False,4.699999809265137,2.1 lac,https://cdn.grofers.com/da/cms-assets/cms/product/852a402a-54ac-41d5-9263-187f4b077171.png,10,10,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,735586,3199757,Country Delight 25 g High Protein Milk,Country Delight 25 g High Protein Milk,Country Delight,450 ml,,60.0,57.0,"5%
+OFF",5,False,4.5,"7,256",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1782724806207-351.png,1,11,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,3471,1923762,Yakult Probiotic Drink,Yakult Probiotic Drink,Yakult,5 x 65 ml,,,90.0,,24,False,4.699999809265137,"54,690",https://cdn.grofers.com/da/cms-assets/cms/product/57862459-07c7-4639-a94a-d913da5b00c7.png,2,12,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,177181,544080,Amul Slim 'n' Trim Skimmed Milk (Zero Cholesterol),Amul Slim 'n' Trim Skimmed Milk (Zero Cholesterol),Amul,1 ltr,,,88.0,,23,False,4.599999904632568,"30,329",https://cdn.grofers.com/da/cms-assets/cms/product/c1fb14c1-2f67-4fa1-bee8-04f68c8cd8e9.png,3,13,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,207766,1286378,Mother Dairy FIT Life Homogenized Double Toned Milk (450 ml),Mother Dairy FIT Life Homogenized Double Toned Milk (450 ml),Mother Dairy,400 ml,,,30.0,,25,False,4.5,"26,460",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785345745206-397.png,4,14,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,313420,1286077,Mother Dairy FIT Life Homogenized Double Toned Milk,Mother Dairy FIT Life Homogenized Double Toned Milk,Mother Dairy,115 ml,,,10.0,,50,False,4.5,"23,567",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1785345745206-413.png,5,15,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,547184,2108884,Amul Cow Milk,Amul Cow Milk,Amul,1 ltr,,,78.0,,9,False,4.599999904632568,"18,140",https://cdn.grofers.com/da/cms-assets/cms/product/5799b89d-2123-4746-b6e7-916722c37aec.png,6,16,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,32685,143334,Mother Dairy Toned Milk,Mother Dairy Toned Milk,Mother Dairy,1 ltr,,,77.0,,8,False,4.599999904632568,"12,221",https://cdn.grofers.com/da/cms-assets/cms/product/dab55302-9f72-4479-bd04-a72e1dd4613e.png,7,17,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,611883,2905550,Mother Dairy Buffalo A2 Milk,Mother Dairy Buffalo A2 Milk,Mother Dairy,500 ml,,,43.0,,2,False,4.400000095367432,"1,241",https://cdn.grofers.com/da/cms-assets/cms/product/6b19f039-2cfa-417b-90a0-2c3ec1a1be78.png,8,18,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,382243,1922646,Yakult Light Probiotic Drink,Yakult Light Probiotic Drink,Yakult,5 x 65 ml,,,100.0,,14,False,4.699999809265137,"18,120",https://cdn.grofers.com/da/cms-assets/cms/product/31a7e4d7-093c-45da-9190-660d202d989d.png,9,19,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,560720,1045984,Yakult Light Mango Probiotic Fermented Milk Drink,Yakult Light Mango Probiotic Fermented Milk Drink,Yakult,5 x 65 ml,,,100.0,,13,False,4.699999809265137,"9,771",https://cdn.grofers.com/da/cms-assets/cms/product/22a31d80-a56a-4241-82ef-8de00a46c9c4.png,10,20,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,547185,2108440,Amul Buffalo A2 Milk,Amul Buffalo A2 Milk,Amul,1 ltr,,,90.0,,7,False,4.5,"16,458",https://cdn.grofers.com/da/cms-assets/cms/product/6032ea96-4ab2-44b4-8b46-f6bbf7cecfa7.png,1,21,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,1453864,3459522,Milky Mist Pro+ 25 g High Protein Milk,Milky Mist Pro+ 25 g High Protein Milk,Milky Mist,250 ml,,99.0,82.0,"17%
+OFF",50,False,4.5,433,https://cdn.grofers.com/da/cms-assets/cms/product/fe3c3c21-e700-4001-8b7b-144942261255.png,2,22,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,138836,1051771,Nestle a+ Toned Milk,Nestle a+ Toned Milk,Nestle a+,1 ltr,,,112.0,,17,False,4.300000190734863,"7,677",https://cdn.grofers.com/da/cms-assets/cms/product/44ceed3c-582b-468c-b206-f2f2a628b9cb.png,3,23,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,74690,1285872,Nestle a+ Slim Skimmed Milk,Nestle a+ Slim Skimmed Milk,Nestle a+,1 ltr,,,99.0,,12,False,4.300000190734863,"7,891",https://cdn.grofers.com/da/cms-assets/cms/product/7a38fdbb-e610-4359-a2fa-9f36ab8fdc48.png,4,24,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,547189,2881091,Amul Calci+ Calcium Rich High Protein Milk,Amul Calci+ Calcium Rich High Protein Milk,Amul,250 ml,,,26.0,,1,False,4.5,"15,827",https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1778241971296-34.png,5,25,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,763175,2723187,Mother Dairy Milk,Mother Dairy Milk,Mother Dairy,500 ml,,,40.0,,3,False,4.199999809265137,170,https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1773387072536-91.png,6,26,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,427633,441001,Amul Camel Milk,Amul Camel Milk,Amul,200 ml,,,25.0,,2,False,4.5,"2,638",https://cdn.grofers.com/da/cms-assets/cms/product/b19e7c30-05c0-4d42-9abc-2c6c2ef7c267.png,7,27,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,626645,1902890,Mother Dairy Milk,Mother Dairy Milk,Mother Dairy,180 ml,,,16.0,,1,False,4.5,345,https://cdn.grofers.com/da/cms-assets/cms/product/20c80cb9-33fb-4d4f-bdde-91ffa4490e57.png,8,28,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,637875,2908418,Country Delight Cow Milk,Country Delight Cow Milk,Country Delight,450 ml,,48.0,47.0,,0,False,4.599999904632568,"29,349",https://cdn.grofers.com/da/cms-assets/cms/product/b91b3590-34ae-4f9b-a53a-6951452fb937.png,9,29,False,
+"Dairy, Bread & Eggs",35588,28.4,76.912,19925,1324674,Mother Dairy Toned Milk,Mother Dairy Toned Milk,Mother Dairy,500 ml,,,31.0,,0,False,4.599999904632568,1.2 lac,https://cdn.grofers.com/da/cms-assets/cms/product/a538dae1-f4a3-49c9-aaf0-586b2855f825.png,10,30,False,

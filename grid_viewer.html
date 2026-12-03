@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Blinkit Scan Tracker</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<style>
+  :root{
+    --bg:#080e1a; --panel:#0f172a; --line:#1e293b;
+    --text:#e2e8f0; --muted:#8194ad; --dim:#5b6c85;
+    --green:#22c55e; --slate:#64748b; --orange:#fb923c; --purple:#a78bfa; --amber:#fbbf24;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{
+    font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg);color:var(--text);display:flex;overflow:hidden;
+  }
+
+  /* ---------- sidebar ---------- */
+  #sidebar{
+    width:372px;flex:0 0 372px;height:100vh;overflow-y:auto;
+    border-right:1px solid var(--line);padding:14px;
+    display:flex;flex-direction:column;gap:12px;
+  }
+  #sidebar::-webkit-scrollbar{width:8px}
+  #sidebar::-webkit-scrollbar-thumb{background:#1e293b;border-radius:8px}
+
+  header h1{font-size:16px;margin:0;letter-spacing:-.01em}
+  header p{margin:3px 0 0;font-size:11.5px;color:var(--muted)}
+
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 13px}
+  .card h2{
+    font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--dim);margin:0 0 10px;font-weight:700;
+  }
+
+  /* ---------- loader ---------- */
+  .drop{
+    border:1.5px dashed #24324a;border-radius:10px;padding:16px 12px;text-align:center;
+    transition:.15s;background:#0b1425;
+  }
+  .drop.over{border-color:var(--green);background:#0d1f18}
+  .drop-title{font-size:12.5px;color:#cbd5e1}
+  .drop-sub{font-size:11px;color:var(--dim);margin:6px 0}
+  code{background:#1e293b;padding:1px 5px;border-radius:4px;font-size:11px;color:#93c5fd}
+  .btn{
+    font:inherit;font-size:12px;padding:6px 12px;border-radius:8px;border:1px solid var(--line);
+    background:#16223a;color:#dbe6f5;cursor:pointer;transition:.15s;
+  }
+  .btn:hover{background:#1d2d4d;border-color:#2b3d5c}
+  .btn.primary{background:#14532d;border-color:#166534;color:#bbf7d0}
+  .btn.primary:hover{background:#166534}
+  .fileinfo{margin-top:10px;font-size:11.5px;color:var(--muted);display:flex;flex-direction:column;gap:2px}
+  .fileinfo b{color:#e2e8f0;font-weight:600}
+
+  /* ---------- progress ---------- */
+  .row{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+  .big{font-size:22px;font-weight:700;color:var(--green);letter-spacing:-.02em}
+  .bar{height:8px;border-radius:99px;background:#16223a;overflow:hidden;margin:10px 0 12px}
+  .barfill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#16a34a,#4ade80);transition:width .35s ease}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+  .tile{background:#0b1425;border:1px solid #17233a;border-radius:9px;padding:7px 4px;text-align:center}
+  .tile-v{display:block;font-size:14px;font-weight:700;color:#e6edf7;font-variant-numeric:tabular-nums}
+  .tile-l{display:block;font-size:9.5px;color:var(--dim);letter-spacing:.05em;text-transform:uppercase;margin-top:1px}
+  .tile.s .tile-v{color:var(--green)}
+  .tile.e .tile-v{color:var(--orange)}
+  .note{font-size:11px;color:var(--dim);margin-top:9px;line-height:1.45}
+
+  /* ---------- layers ---------- */
+  .chk{display:flex;align-items:center;gap:8px;padding:5px 0;font-size:12.5px;cursor:pointer;color:#cbd5e1}
+  .chk input{accent-color:#22c55e;width:13px;height:13px;cursor:pointer}
+  .chk .n{margin-left:auto;font-size:11px;color:var(--dim);font-variant-numeric:tabular-nums}
+  .dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:0 0 auto}
+  .dot.hollow{background:transparent;border:1.6px solid var(--purple)}
+
+  /* ---------- cities ---------- */
+  .city{
+    display:block;width:100%;text-align:left;background:transparent;border:0;color:inherit;
+    font:inherit;padding:7px 6px;border-radius:8px;cursor:pointer;
+  }
+  .city:hover{background:#13203a}
+  .city .r1{display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px}
+  .city .r1 span{color:var(--green);font-weight:600;font-variant-numeric:tabular-nums}
+  .cbar{height:4px;border-radius:99px;background:#16223a;overflow:hidden}
+  .cbar i{display:block;height:100%;background:#22c55e;border-radius:99px}
+  .city .r2{display:flex;justify-content:space-between;font-size:10.5px;color:var(--dim);margin-top:4px}
+
+  /* ---------- errors ---------- */
+  .erow{display:flex;justify-content:space-between;font-size:12px;padding:4px 0;color:#cbd5e1}
+  .erow b{color:var(--orange);font-variant-numeric:tabular-nums}
+
+  /* ---------- store list ---------- */
+  .search{
+    width:100%;background:#0b1425;border:1px solid #1c2942;color:#e2e8f0;border-radius:8px;
+    padding:7px 10px;font:inherit;font-size:12.5px;margin-bottom:8px;outline:none;
+  }
+  .search:focus{border-color:#2b4a7a}
+  .scroll{max-height:250px;overflow-y:auto;margin:0 -4px}
+  .scroll::-webkit-scrollbar{width:7px}
+  .scroll::-webkit-scrollbar-thumb{background:#1e293b;border-radius:8px}
+  .store{
+    display:flex;justify-content:space-between;align-items:center;gap:8px;
+    padding:6px 8px;border-radius:7px;cursor:pointer;font-size:12.5px;
+  }
+  .store:hover{background:#13203a}
+  .store.active{background:#1c2f18;outline:1px solid #2f5d2a}
+  .store .mid{font-weight:600;color:#c7d6ea;font-variant-numeric:tabular-nums}
+  .store .meta{font-size:10.5px;color:var(--dim);white-space:nowrap}
+
+  .empty{font-size:11.5px;color:var(--dim);padding:6px 2px;line-height:1.5}
+  .exports{display:flex;flex-direction:column;gap:7px}
+
+  /* ---------- map ---------- */
+  #map{flex:1 1 auto;height:100vh;background:#0a1020}
+  .leaflet-container{background:#0a1020;font-family:inherit}
+  .leaflet-control-attribution{background:rgba(10,16,32,.8)!important;color:#5b6c85!important;font-size:10px}
+  .leaflet-control-attribution a{color:#7f93ad!important}
+
+  .legend{
+    background:rgba(15,23,42,.94);border:1px solid var(--line);border-radius:10px;
+    padding:8px 10px;font-size:11px;color:#cbd5e1;line-height:1.75;
+  }
+  .legend i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:7px;vertical-align:middle}
+  .legend i.hollow{background:transparent;border:1.6px solid var(--purple)}
+
+  .city-label{
+    background:transparent;border:0;box-shadow:none;color:#334155;
+    font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  }
+  .city-label::before{display:none}
+
+  /* ---------- popups ---------- */
+  .leaflet-popup-content-wrapper{background:#0f172a;color:#e2e8f0;border:1px solid #24324a;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.5)}
+  .leaflet-popup-tip{background:#0f172a;border:1px solid #24324a}
+  .leaflet-popup-content{margin:10px 12px;font-size:12px;line-height:1.5}
+  .pp-h{font-weight:700;font-size:13px;margin-bottom:7px}
+  .pp-h.ok{color:#4ade80}
+  .pp-h.err{color:#fb923c}
+  .pp-h.idle{color:#a78bfa}
+  .pp-r{display:flex;justify-content:space-between;gap:14px;color:#9fb0c7}
+  .pp-r b{color:#dbe6f5;font-weight:600;font-variant-numeric:tabular-nums}
+  .pp-btn{
+    margin-top:9px;width:100%;font:inherit;font-size:11.5px;padding:6px;border-radius:7px;cursor:pointer;
+    background:#14532d;border:1px solid #166534;color:#bbf7d0;
+  }
+  .pp-btn:hover{background:#166534}
+
+  @media (max-width:820px){
+    body{flex-direction:column}
+    #sidebar{width:100%;flex:0 0 auto;height:auto;max-height:46vh;border-right:0;border-bottom:1px solid var(--line)}
+    #map{height:54vh;flex:1 1 auto}
+  }
+</style>
+</head>
+<body>
+
+<aside id="sidebar">
+  <header>
+    <h1>Blinkit Scan Tracker</h1>
+    <p>Grid coverage &amp; dark-store discovery</p>
+  </header>
+
+  <section class="card">
+    <div id="drop" class="drop">
+      <div class="drop-title">Drop <code>checkpoint.jsonl</code> here</div>
+      <div class="drop-sub">— or —</div>
+      <button id="pick" class="btn primary">Choose file</button>
+      <input id="file" type="file" accept=".jsonl,.json,.txt" hidden />
+    </div>
+    <div id="fileinfo" class="fileinfo" hidden></div>
+  </section>
+
+  <section class="card">
+    <div class="row"><h2 style="margin:0">Progress</h2><span id="pct" class="big">—</span></div>
+    <div class="bar"><div id="barfill" class="barfill"></div></div>
+    <div class="tiles">
+      <div class="tile"><span class="tile-v" id="t-done">—</span><span class="tile-l">done</span></div>
+      <div class="tile"><span class="tile-v" id="t-left">—</span><span class="tile-l">left</span></div>
+      <div class="tile s"><span class="tile-v" id="t-stores">—</span><span class="tile-l">stores</span></div>
+      <div class="tile e"><span class="tile-v" id="t-errors">—</span><span class="tile-l">errors</span></div>
+    </div>
+    <div id="note" class="note"></div>
+  </section>
+
+  <section class="card">
+    <h2>Layers</h2>
+    <label class="chk"><input type="checkbox" data-layer="stores" checked><i class="dot" style="background:var(--green)"></i>Store found<span class="n" id="c-stores">0</span></label>
+    <label class="chk"><input type="checkbox" data-layer="unserved" checked><i class="dot" style="background:var(--slate)"></i>Out of service<span class="n" id="c-unserved">0</span></label>
+    <label class="chk"><input type="checkbox" data-layer="errors" checked><i class="dot" style="background:var(--orange)"></i>Scan errors<span class="n" id="c-errors">0</span></label>
+    <label class="chk"><input type="checkbox" data-layer="remaining" checked><i class="dot hollow"></i>Not scanned yet<span class="n" id="c-remaining">0</span></label>
+    <label class="chk"><input type="checkbox" data-layer="bounds" checked><i class="dot" style="background:#334155"></i>City bounds<span class="n" id="c-bounds">6</span></label>
+  </section>
+
+  <section class="card">
+    <h2>Cities</h2>
+    <div id="cities"><div class="empty">Load a checkpoint file to see progress.</div></div>
+  </section>
+
+  <section class="card" id="errors-card" hidden>
+    <h2>Error breakdown</h2>
+    <div id="errors"></div>
+    <div class="note">Failed points are stored as “done”, so the scanner will skip them on resume. Use the export below to re-queue them.</div>
+  </section>
+
+  <section class="card">
+    <h2>Stores</h2>
+    <input id="store-search" class="search" type="search" placeholder="Filter by merchant id or city…" />
+    <div id="stores" class="scroll"><div class="empty">No data.</div></div>
+  </section>
+
+  <section class="card">
+    <h2>Export</h2>
+    <div class="exports">
+      <button id="exp-csv" class="btn">Download store_map.csv</button>
+      <button id="exp-retry" class="btn">Download checkpoint without errors</button>
+    </div>
+  </section>
+</aside>
+
+<div id="map"></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  /* ══════════════════════════════════════════════════════════════
+     CONFIG — must mirror safe_mapper.py
+     ══════════════════════════════════════════════════════════════ */
+  const STEP = 0.018;
+  const CITIES = {
+    "Delhi":     { lat: [28.30, 29.00], lon: [76.75, 77.45] },
+    "Gurugram":  { lat: [28.20, 28.55], lon: [76.75, 77.25] },
+    "Noida":     { lat: [28.35, 28.70], lon: [77.20, 77.70] },
+    "Ghaziabad": { lat: [28.55, 28.90], lon: [77.30, 77.80] },
+    "Faridabad": { lat: [28.25, 28.60], lon: [77.15, 77.60] },
+    "Bengaluru": { lat: [12.75, 13.30], lon: [77.35, 77.90] }
+  };
+
+  /* ══════════════════════════════════════════════════════════════
+     STATE
+     ══════════════════════════════════════════════════════════════ */
+  const state = {
+    records: [],          // deduped checkpoint rows
+    doneKeys: new Set(),  // "lat4|lon4" of every scanned point
+    grid: [],             // full theoretical grid
+    remaining: [],        // grid points not yet scanned
+    coveredGrid: 0,
+    extra: 0,             // scanned points outside the current grid
+    stores: new Map(),    // merchant_id -> { mid, city, pts[] }
+    counts: { store: 0, unserved: 0, error: 0 },
+    errorGroups: new Map(),
+    cityTotals: {},
+    cityDone: {},
+    cityErrors: {},
+    cityStores: {},
+    loadedAt: null,
+    fileName: ""
+  };
+
+  let map = null;
+  let layers = {};
+  let activeStore = null;
+
+  /* ══════════════════════════════════════════════════════════════
+     HELPERS
+     ══════════════════════════════════════════════════════════════ */
+  const $ = (s) => document.querySelector(s);
+  const nf = (n) => (n == null ? "—" : n.toLocaleString("en-US"));
+  const key6 = (a, b) => a.toFixed(6) + "|" + b.toFixed(6);
+  const key4 = (a, b) => a.toFixed(4) + "|" + b.toFixed(4);
+
+  const esc = (s) =>
+    String(s == null ? "" : s).replace(/[&<>"']/g, (c) =>
+      ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])
+    );
+
+  function fmtTime(iso) {
+    try {
+      const d = new Date(iso);
+      if (isNaN(d)) return iso;
+      return d.toLocaleString(undefined, {
+        month: "short", day: "numeric", hour: "2-digit", minute: "2-digit"
+      });
+    } catch (e) { return iso; }
+  }
+
+  function isError(r) {
+    if (r.merchant_id) return false;
+    if (r.error_kind && r.error_kind !== "out_of_service") return true;
+    if (typeof r.status === "number" && r.status >= 400) return true;
+    return false;
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     GRID (mirrors iter_grid() in Python)
+     ══════════════════════════════════════════════════════════════ */
+  function buildGrid() {
+    const grid = [];
+    const totals = {};
+    for (const city in CITIES) {
+      const bb = CITIES[city];
+      let lat = bb.lat[0];
+      let n = 0;
+      while (lat <= bb.lat[1]) {
+        let lon = bb.lon[0];
+        while (lon <= bb.lon[1]) {
+          grid.push({ lat: +lat.toFixed(6), lon: +lon.toFixed(6), city });
+          n++;
+          lon += STEP;
+        }
+        lat += STEP;
+      }
+      totals[city] = n;
+    }
+    return { grid, totals };
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     PARSING
+     ══════════════════════════════════════════════════════════════ */
+  function addRecord(map, r) {
+    if (!r || typeof r !== "object") return;
+    const lat = Number(r.lat), lon = Number(r.lon);
+    if (!isFinite(lat) || !isFinite(lon)) return;
+    r.lat = lat; r.lon = lon;
+    if (r.merchant_id != null) r.merchant_id = String(r.merchant_id);
+    if (!r.city) r.city = "Unknown";
+    map.set(key6(lat, lon), r); // last write wins
+  }
+
+  function parseCheckpoint(text) {
+    const out = new Map();
+    const t = (text || "").trim();
+    if (!t) return [];
+
+    // whole-file JSON array
+    if (t[0] === "[") {
+      try {
+        const arr = JSON.parse(t);
+        if (Array.isArray(arr)) { arr.forEach((r) => addRecord(out, r)); return [...out.values()]; }
+      } catch (e) { /* fall through to JSONL */ }
+    }
+    for (const line of t.split(/\r?\n/)) {
+      const s = line.trim();
+      if (!s) continue;
+      try { addRecord(out, JSON.parse(s)); } catch (e) { /* skip bad line */ }
+    }
+    return [...out.values()];
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     RECOMPUTE
+     ══════════════════════════════════════════════════════════════ */
+  function recompute() {
+    state.doneKeys = new Set(state.records.map((r) => key4(r.lat, r.lon)));
+    state.stores = new Map();
+    state.counts = { store: 0, unserved: 0, error: 0 };
+    state.errorGroups = new Map();
+    state.cityDone = {};
+    state.cityErrors = {};
+    state.cityStores = {};
+
+    for (const r of state.records) {
+      const city = r.city || "Unknown";
+      state.cityDone[city] = (state.cityDone[city] || 0) + 1;
+
+      if (r.merchant_id) {
+        state.counts.store++;
+        let s = state.stores.get(r.merchant_id);
+        if (!s) { s = { mid: r.merchant_id, city: city, pts: [], _c: {} }; state.stores.set(r.merchant_id, s); }
+        s.pts.push({ lat: r.lat, lon: r.lon });
+        s._c[city] = (s._c[city] || 0) + 1;
+      } else if (isError(r)) {
+        state.counts.error++;
+        state.cityErrors[city] = (state.cityErrors[city] || 0) + 1;
+        const k = "HTTP " + (r.status || "?") + " · " + (r.error_kind || "error");
+        state.errorGroups.set(k, (state.errorGroups.get(k) || 0) + 1);
+      } else {
+        state.counts.unserved++;
+      }
+    }
+
+    // finalise store city + per-city store count
+    for (const s of state.stores.values()) {
+      const best = Object.entries(s._c).sort((a, b) => b[1] - a[1])[0];
+      s.city = best ? best[0] : "Unknown";
+      delete s._c;
+      state.cityStores[s.city] = (state.cityStores[s.city] || 0) + 1;
+    }
+
+    // grid coverage
+    let covered = 0;
+    const remaining = [];
+    for (const p of state.grid) {
+      if (state.doneKeys.has(key4(p.lat, p.lon))) covered++;
+      else remaining.push(p);
+    }
+    state.coveredGrid = covered;
+    state.remaining = remaining;
+    state.extra = state.records.length - covered;
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     MAP
+     ══════════════════════════════════════════════════════════════ */
+  function initMap() {
+    map = L.map("map", { preferCanvas: true, zoomSnap: 0.5, minZoom: 5 })
+      .setView([22, 78], 5);
+
+    // ── Free, no-API-key basemaps ──────────────────────────────
+// Esri tiles use {z}/{y}/{x} order (y before x) — Leaflet handles it.
+const BASEMAPS = {
+  Dark: {
+    url:  "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+    attr: "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors",
+    max:  16
+  },
+  Satellite: {
+    url:  "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    attr: "Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics",
+    max:  19
+  },
+  Streets: {
+    url:  "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    attr: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+    max:  19
+  }
+};
+
+const baseLayers = {};
+for (const name in BASEMAPS) {
+  baseLayers[name] = L.tileLayer(BASEMAPS[name].url, {
+    attribution: BASEMAPS[name].attr,
+    maxZoom: BASEMAPS[name].max
+  });
+}
+baseLayers.Dark.addTo(map);
+L.control.layers(baseLayers, null, { position: "topright", collapsed: true }).addTo(map);
+
+    layers = {
+      remaining: L.layerGroup(),
+      unserved:  L.layerGroup(),
+      errors:    L.layerGroup(),
+      stores:    L.layerGroup(),
+      bounds:    L.layerGroup(),
+      highlight: L.layerGroup().addTo(map)
+    };
+
+    // legend
+    const legend = L.control({ position: "bottomright" });
+    legend.onAdd = function () {
+      const d = L.DomUtil.create("div", "legend");
+      d.innerHTML =
+        '<div><i style="background:#22c55e"></i>Store found</div>' +
+        '<div><i style="background:#64748b"></i>Out of service</div>' +
+        '<div><i style="background:#fb923c"></i>Scan error</div>' +
+        '<div><i class="hollow"></i>Not scanned</div>';
+      return d;
+    };
+    legend.addTo(map);
+
+    // fit-all button
+    const FitCtl = L.Control.extend({
+      options: { position: "topright" },
+      onAdd: function () {
+        const b = L.DomUtil.create("button", "btn");
+        b.textContent = "⤢ Fit grid";
+        b.style.cssText = "padding:6px 10px;font-size:12px";
+        L.DomEvent.disableClickPropagation(b);
+        b.onclick = fitAll;
+        return b;
+      }
+    });
+    map.addControl(new FitCtl());
+
+    window.addEventListener("resize", () => map.invalidateSize());
+    setTimeout(() => map.invalidateSize(), 200);
+  }
+
+  function fitAll() {
+    const b = L.latLngBounds([]);
+    for (const c in CITIES) {
+      b.extend([[CITIES[c].lat[0], CITIES[c].lon[0]], [CITIES[c].lat[1], CITIES[c].lon[1]]]);
+    }
+    map.fitBounds(b, { padding: [20, 20] });
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     MARKERS
+     ══════════════════════════════════════════════════════════════ */
+  function popupHtml(r) {
+    const ok = !!r.merchant_id;
+    const err = isError(r);
+    const cls = ok ? "ok" : err ? "err" : "idle";
+    const title = ok ? "Store " + esc(r.merchant_id) : err ? "Scan error" : "Out of service";
+    let h = '<div class="pp"><div class="pp-h ' + cls + '">' + title + "</div>";
+    h += '<div class="pp-r"><span>City</span><b>' + esc(r.city) + "</b></div>";
+    h += '<div class="pp-r"><span>Lat / Lon</span><b>' + r.lat.toFixed(5) + ", " + r.lon.toFixed(5) + "</b></div>";
+    h += '<div class="pp-r"><span>HTTP</span><b>' + (r.status == null ? "—" : r.status) + "</b></div>";
+    if (r.error_kind) h += '<div class="pp-r"><span>Error</span><b>' + esc(r.error_kind) + "</b></div>";
+    if (r.queried_at) h += '<div class="pp-r"><span>Scanned</span><b>' + esc(fmtTime(r.queried_at)) + "</b></div>";
+    if (ok) {
+      const g = state.stores.get(r.merchant_id);
+      h += '<button class="pp-btn" onclick="window.__focusStore(\'' + esc(r.merchant_id) + '\')">' +
+           "Show this store's " + (g ? g.pts.length : 0) + " points</button>";
+    }
+    return h + "</div>";
+  }
+
+  function remainingPopup(p) {
+    return '<div class="pp"><div class="pp-h idle">Not scanned yet</div>' +
+      '<div class="pp-r"><span>City</span><b>' + esc(p.city) + "</b></div>" +
+      '<div class="pp-r"><span>Lat / Lon</span><b>' + p.lat.toFixed(5) + ", " + p.lon.toFixed(5) + "</b></div>" +
+      "</div>";
+  }
+
+  function buildMarkers() {
+    for (const k in layers) {
+      if (k === "highlight") { layers[k].clearLayers(); continue; }
+      layers[k].clearLayers();
+    }
+    activeStore = null;
+
+    // scanned points
+    for (const r of state.records) {
+      const ll = [r.lat, r.lon];
+      let marker, group;
+      if (r.merchant_id) {
+        marker = L.circleMarker(ll, {
+          radius: 3.6, stroke: false, fillColor: "#22c55e", fillOpacity: 0.95
+        });
+        group = layers.stores;
+      } else if (isError(r)) {
+        marker = L.circleMarker(ll, {
+          radius: 3.2, stroke: false, fillColor: "#fb923c", fillOpacity: 0.95
+        });
+        group = layers.errors;
+      } else {
+        marker = L.circleMarker(ll, {
+          radius: 2.6, stroke: false, fillColor: "#64748b", fillOpacity: 0.9
+        });
+        group = layers.unserved;
+      }
+      marker.bindPopup(() => popupHtml(r), { maxWidth: 280, minWidth: 210 });
+      group.addLayer(marker);
+    }
+
+    // not-yet-scanned grid
+    for (const p of state.remaining) {
+      const m = L.circleMarker([p.lat, p.lon], {
+        radius: 2.6, weight: 1, color: "#a78bfa", opacity: 0.55,
+        fill: false, interactive: true
+      });
+      m.bindPopup(() => remainingPopup(p), { maxWidth: 260 });
+      layers.remaining.addLayer(m);
+    }
+
+    // city bounds + labels
+    for (const city in CITIES) {
+      const bb = CITIES[city];
+      L.rectangle(
+        [[bb.lat[0], bb.lon[0]], [bb.lat[1], bb.lon[1]]],
+        { color: "#334155", weight: 1, dashArray: "6 6", fill: false, interactive: false }
+      ).addTo(layers.bounds);
+
+      L.marker([bb.lat[1], (bb.lon[0] + bb.lon[1]) / 2], {
+        interactive: false,
+        icon: L.divIcon({ className: "city-label", html: city, iconSize: [120, 14] })
+      }).addTo(layers.bounds);
+    }
+
+    syncLayerVisibility();
+    syncLayerCounts();
+  }
+
+  function syncLayerVisibility() {
+    document.querySelectorAll("[data-layer]").forEach((cb) => {
+      const g = layers[cb.dataset.layer];
+      if (!g) return;
+      if (cb.checked) { if (!map.hasLayer(g)) g.addTo(map); }
+      else if (map.hasLayer(g)) map.removeLayer(g);
+    });
+  }
+
+  function syncLayerCounts() {
+    $("#c-stores").textContent = nf(state.counts.store);
+    $("#c-unserved").textContent = nf(state.counts.unserved);
+    $("#c-errors").textContent = nf(state.counts.error);
+    $("#c-remaining").textContent = nf(state.remaining.length);
+    $("#c-bounds").textContent = Object.keys(CITIES).length;
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     FOCUS A STORE
+     ══════════════════════════════════════════════════════════════ */
+  function convexHull(points) {
+    if (points.length < 3) return points.slice();
+    const pts = points.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    const cross = (o, a, b) =>
+      (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+    const lower = [];
+    for (const p of pts) {
+      while (lower.length >= 2 && cross(lower[lower.length - 2], lower[lower.length - 1], p) <= 0) lower.pop();
+      lower.push(p);
+    }
+    const upper = [];
+    for (let i = pts.length - 1; i >= 0; i--) {
+      const p = pts[i];
+      while (upper.length >= 2 && cross(upper[upper.length - 2], upper[upper.length - 1], p) <= 0) upper.pop();
+      upper.push(p);
+    }
+    lower.pop(); upper.pop();
+    return lower.concat(upper);
+  }
+
+  function focusStore(mid) {
+    const s = state.stores.get(String(mid));
+    if (!s || !s.pts.length) return;
+    activeStore = s.mid;
+
+    layers.highlight.clearLayers();
+    const latlngs = s.pts.map((p) => [p.lat, p.lon]);
+
+    const hull = convexHull(latlngs);
+    if (hull.length >= 3) {
+      L.polygon(hull, {
+        color: "#fbbf24", weight: 1.8, dashArray: "5 5",
+        fillColor: "#fbbf24", fillOpacity: 0.07
+      }).addTo(layers.highlight);
+    }
+
+    s.pts.forEach((p) => {
+      L.circleMarker([p.lat, p.lon], {
+        radius: 5.5, color: "#fbbf24", weight: 1.5,
+        fillColor: "#fbbf24", fillOpacity: 0.55
+      }).addTo(layers.highlight);
+    });
+
+    const cLat = s.pts.reduce((a, p) => a + p.lat, 0) / s.pts.length;
+    const cLon = s.pts.reduce((a, p) => a + p.lon, 0) / s.pts.length;
+    L.circleMarker([cLat, cLon], {
+      radius: 9, color: "#fbbf24", weight: 2.2, fillColor: "#000", fillOpacity: 0.35
+    }).bindTooltip("≈ " + cLat.toFixed(5) + ", " + cLon.toFixed(5), { direction: "top" })
+      .addTo(layers.highlight);
+
+    map.fitBounds(L.latLngBounds(latlngs).pad(0.35), { maxZoom: 14 });
+
+    document.querySelectorAll(".store").forEach((el) => {
+      el.classList.toggle("active", el.dataset.mid === s.mid);
+    });
+  }
+  window.__focusStore = focusStore;
+
+  function fitCity(city) {
+    const bb = CITIES[city];
+    if (!bb) return;
+    map.fitBounds([[bb.lat[0], bb.lon[0]], [bb.lat[1], bb.lon[1]]], { padding: [20, 20] });
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     RENDER — STATS / CITIES / ERRORS / STORES
+     ══════════════════════════════════════════════════════════════ */
+  function renderStats() {
+    const total = state.grid.length;
+    const done = state.coveredGrid;
+    const left = state.remaining.length;
+    const pct = total ? (done / total) * 100 : 0;
+
+    $("#pct").textContent = state.records.length ? pct.toFixed(1) + "%" : "—";
+    $("#barfill").style.width = pct.toFixed(2) + "%";
+    $("#t-done").textContent = state.records.length ? nf(done) : "—";
+    $("#t-left").textContent = state.records.length ? nf(left) : "—";
+    $("#t-stores").textContent = state.records.length ? nf(state.stores.size) : "—";
+    $("#t-errors").textContent = state.records.length ? nf(state.counts.error) : "—";
+
+    const notes = [];
+    notes.push("Grid: <b>" + nf(total) + "</b> points @ ~" + Math.round(STEP * 111000) + " m spacing across " + Object.keys(CITIES).length + " cities.");
+    if (state.extra > 0) {
+      notes.push("＋" + nf(state.extra) + " scanned points fall outside the current grid bounds (not counted above).");
+    }
+    $("#note").innerHTML = notes.join("<br>");
+  }
+
+  function renderCities() {
+    const el = $("#cities");
+    if (!state.records.length) {
+      el.innerHTML = '<div class="empty">Load a checkpoint file to see progress.</div>';
+      return;
+    }
+    const html = Object.keys(CITIES).map((city) => {
+      const total = state.cityTotals[city] || 0;
+      const done = state.cityDone[city] || 0;
+      const pct = total ? Math.min(100, (done / total) * 100) : 0;
+      const stores = state.cityStores[city] || 0;
+      const errs = state.cityErrors[city] || 0;
+      return (
+        '<button class="city" data-city="' + esc(city) + '">' +
+          '<div class="r1"><b>' + esc(city) + "</b><span>" + pct.toFixed(0) + "%</span></div>" +
+          '<div class="cbar"><i style="width:' + pct.toFixed(1) + '%"></i></div>' +
+          '<div class="r2"><span>' + nf(done) + " / " + nf(total) + " scanned</span>" +
+          "<span>" + stores + " stores" + (errs ? " · " + errs + " err" : "") + "</span></div>" +
+        "</button>"
+      );
+    }).join("");
+    el.innerHTML = html;
+  }
+
+  function renderErrors() {
+    const card = $("#errors-card");
+    if (!state.errorGroups.size) { card.hidden = true; return; }
+    card.hidden = false;
+    const rows = [...state.errorGroups.entries()]
+      .sort((a, b) => b[1] - a[1])
+      .map(([k, n]) => '<div class="erow"><span>' + esc(k) + "</span><b>" + nf(n) + "</b></div>")
+      .join("");
+    $("#errors").innerHTML = rows;
+  }
+
+  function renderStoreList() {
+    const el = $("#stores");
+    if (!state.stores.size) {
+      el.innerHTML = '<div class="empty">No stores discovered yet.</div>';
+      return;
+    }
+    const q = ($("#store-search").value || "").trim().toLowerCase();
+    const arr = [...state.stores.values()]
+      .filter((s) => !q || s.mid.toLowerCase().includes(q) || (s.city || "").toLowerCase().includes(q))
+      .sort((a, b) => b.pts.length - a.pts.length || a.mid.localeCompare(b.mid));
+
+    if (!arr.length) {
+      el.innerHTML = '<div class="empty">No store matches “' + esc(q) + '”.</div>';
+      return;
+    }
+    const LIMIT = 300;
+    let html = arr.slice(0, LIMIT).map((s) =>
+      '<div class="store' + (s.mid === activeStore ? " active" : "") + '" data-mid="' + esc(s.mid) + '">' +
+        '<span class="mid">#' + esc(s.mid) + "</span>" +
+        '<span class="meta">' + esc(s.city) + " · " + s.pts.length + " pts</span>" +
+      "</div>"
+    ).join("");
+    if (arr.length > LIMIT) {
+      html += '<div class="empty">… and ' + nf(arr.length - LIMIT) + " more (narrow the filter).</div>";
+    }
+    el.innerHTML = html;
+  }
+
+  function renderAll() {
+    renderStats();
+    renderCities();
+    renderErrors();
+    renderStoreList();
+    buildMarkers();
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     FILE LOADING
+     ══════════════════════════════════════════════════════════════ */
+  function loadText(text, name) {
+    const recs = parseCheckpoint(text);
+    if (!recs.length) {
+      alert("No valid records found in that file.\nExpected JSONL rows with numeric lat/lon.");
+      return;
+    }
+    state.records = recs;
+    state.fileName = name || "checkpoint.jsonl";
+    state.loadedAt = new Date();
+
+    recompute();
+    renderAll();
+
+    const first = state.records[0];
+    const last = state.records[state.records.length - 1];
+    $("#fileinfo").hidden = false;
+    $("#fileinfo").innerHTML =
+      "<div><b>" + esc(state.fileName) + "</b></div>" +
+      "<div>" + nf(state.records.length) + " unique points · " +
+      nf(state.stores.size) + " stores</div>" +
+      "<div>Last scan: " + esc(fmtTime(last.queried_at || "")) + "</div>";
+
+    fitAll();
+  }
+
+  function readFile(file) {
+    if (!file) return;
+    file.text().then((t) => loadText(t, file.name)).catch((e) => alert("Could not read file: " + e));
+  }
+
+  async function tryAutoLoad() {
+    try {
+      const res = await fetch("checkpoint.jsonl", { cache: "no-store" });
+      if (!res.ok) return;
+      const text = await res.text();
+      const t = text.trim();
+      if (!t || t[0] === "<") return; // 404 page / HTML
+      loadText(text, "checkpoint.jsonl (auto-loaded)");
+    } catch (e) { /* file:// or not present — ignore */ }
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     EXPORTS
+     ══════════════════════════════════════════════════════════════ */
+  function download(name, text, mime) {
+    const blob = new Blob([text], { type: mime || "text/plain;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url; a.download = name;
+    document.body.appendChild(a); a.click();
+    setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 500);
+  }
+
+  const csvCell = (v) => {
+    const s = String(v == null ? "" : v);
+    return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+  };
+
+  function exportCSV() {
+    if (!state.stores.size) { alert("No stores to export yet."); return; }
+    const cols = ["merchant_id", "city", "representative_lat", "representative_lon",
+                  "num_discovery_points", "min_lat", "max_lat", "min_lon", "max_lon"];
+    const rows = [...state.stores.values()].map((s) => {
+      const lats = s.pts.map((p) => p.lat);
+      const lons = s.pts.map((p) => p.lon);
+      const avg = (a) => a.reduce((x, y) => x + y, 0) / a.length;
+      return {
+        merchant_id: s.mid,
+        city: s.city,
+        representative_lat: avg(lats).toFixed(6),
+        representative_lon: avg(lons).toFixed(6),
+        num_discovery_points: s.pts.length,
+        min_lat: Math.min.apply(null, lats).toFixed(6),
+        max_lat: Math.max.apply(null, lats).toFixed(6),
+        min_lon: Math.min.apply(null, lons).toFixed(6),
+        max_lon: Math.max.apply(null, lons).toFixed(6)
+      };
+    }).sort((a, b) => a.city.localeCompare(b.city) || a.merchant_id.localeCompare(b.merchant_id));
+
+    const out = [cols.join(",")]
+      .concat(rows.map((r) => cols.map((c) => csvCell(r[c])).join(",")))
+      .join("\n");
+    download("store_map.csv", out, "text/csv;charset=utf-8");
+  }
+
+  function exportRetry() {
+    if (!state.records.length) { alert("Nothing loaded."); return; }
+    const keep = state.records.filter((r) => !isError(r));
+    const dropped = state.records.length - keep.length;
+    if (!dropped) { alert("No error rows to drop — everything looks clean."); return; }
+    if (!confirm("Drop " + dropped + " error rows so the scanner re-visits them?\n\nThe file downloads as checkpoint.jsonl — replace your existing one with it.")) return;
+    download("checkpoint.jsonl", keep.map((r) => JSON.stringify(r)).join("\n") + "\n", "application/x-ndjson");
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     UI WIRING
+     ══════════════════════════════════════════════════════════════ */
+  function bindUI() {
+    // file picker
+    $("#pick").addEventListener("click", () => $("#file").click());
+    $("#file").addEventListener("change", (e) => readFile(e.target.files[0]));
+
+    // drag & drop (whole window)
+    const dz = $("#drop");
+    ["dragenter", "dragover"].forEach((ev) =>
+      window.addEventListener(ev, (e) => { e.preventDefault(); dz.classList.add("over"); })
+    );
+    ["dragleave", "drop"].forEach((ev) =>
+      window.addEventListener(ev, (e) => { e.preventDefault(); if (ev === "drop" || e.target === document.documentElement) dz.classList.remove("over"); })
+    );
+    window.addEventListener("drop", (e) => {
+      e.preventDefault();
+      dz.classList.remove("over");
+      const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+      if (f) readFile(f);
+    });
+
+    // layer toggles
+    document.querySelectorAll("[data-layer]").forEach((cb) => {
+      cb.addEventListener("change", syncLayerVisibility);
+    });
+
+    // city rows (delegated)
+    $("#cities").addEventListener("click", (e) => {
+      const btn = e.target.closest(".city");
+      if (btn) fitCity(btn.dataset.city);
+    });
+
+    // store rows (delegated)
+    $("#stores").addEventListener("click", (e) => {
+      const row = e.target.closest(".store");
+      if (row) focusStore(row.dataset.mid);
+    });
+
+    // store search
+    $("#store-search").addEventListener("input", renderStoreList);
+
+    // exports
+    $("#exp-csv").addEventListener("click", exportCSV);
+    $("#exp-retry").addEventListener("click", exportRetry);
+  }
+
+  /* ══════════════════════════════════════════════════════════════
+     BOOT
+     ══════════════════════════════════════════════════════════════ */
+  function init() {
+    const { grid, totals } = buildGrid();
+    state.grid = grid;
+    state.cityTotals = totals;
+
+    initMap();
+    bindUI();
+    renderStats();
+    renderCities();
+    tryAutoLoad();
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
+</script>
+</body>
+</html>

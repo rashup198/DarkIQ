@@ -1,0 +1,78 @@
+Blinkit extraction summary
+Coordinate:    (28.4, 76.912)
+Expected store: 35588
+Extracted at:  2026-12-01T16:53:07.373150+00:00
+
+Atta, Rice & Dal
+  Products extracted: 85
+  Unique brands:      41
+  Price range:        ₹64 – ₹1031
+  Out of stock:       0
+  Ad placements:      0
+  Top brands:         Aashirvaad (14), Two Brothers (6), Fortune (4)
+
+Oil, Ghee & Masala
+  Products extracted: 180
+  Unique brands:      63
+  Price range:        ₹142 – ₹2422
+  Out of stock:       0
+  Ad placements:      0
+  Top brands:         Fortune (12), Saffola (11), Anveshan (9)
+
+Dairy, Bread & Eggs
+  Products extracted: 22
+  Unique brands:      6
+  Price range:        ₹10 – ₹121
+  Out of stock:       0
+  Ad placements:      1
+  Top brands:         Amul (12), Mother Dairy (5), Yakult (2)
+
+Vegetables & Fruits
+  Products extracted: 199
+  Unique brands:      14
+  Price range:        ₹12 – ₹1559
+  Out of stock:       0
+  Ad placements:      0
+  Top brands:         Freshbury (122), Krishi Cress (12), Siya Fruits And Vegetables (5)
+
+Bakery & Biscuits
+  Products extracted: 197
+  Unique brands:      63
+  Price range:        ₹20 – ₹551
+  Out of stock:       0
+  Ad placements:      3
+  Top brands:         Unibic (15), Karachi Bakery (10), Slurrp Farm (9)
+
+Dry Fruits & Cereals
+  Products extracted: 200
+  Unique brands:      62
+  Price range:        ₹34 – ₹1799
+  Out of stock:       0
+  Ad placements:      5
+  Top brands:         Whole Farm (27), Farmley (21), Organic Box (17)
+
+Chicken, Meat & Fish
+  Products extracted: 46
+  Unique brands:      12
+  Price range:        ₹99 – ₹369
+  Out of stock:       0
+  Ad placements:      0
+  Top brands:         TWM (12), Delichic (9), Meatzza (6)
+
+Kitchenware & Appliances
+  Products extracted: 35
+  Unique brands:      19
+  Price range:        ₹169 – ₹1099
+  Out of stock:       0
+  Ad placements:      0
+  Top brands:         GO24 (5), Boldfit (4), Slovic (4)
+
+Chips & Namkeen
+  Products extracted: 200
+  Unique brands:      55
+  Price range:        ₹16 – ₹275
+  Out of stock:       0
+  Ad placements:      1
+  Top brands:         Crax (23), Lay's (15), Kurkure (10)
+
+TOTAL: 1164 products across 9 categories
